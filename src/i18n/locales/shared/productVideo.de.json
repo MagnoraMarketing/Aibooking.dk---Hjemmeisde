@@ -5,25 +5,60 @@
   "play": "Produktvideo abspielen",
   "chaptersLabel": "Kapitel im Video",
   "chapterAt": "Zu {{time}} springen: {{title}}",
-  "note": "Das Beispiel nutzt erfundene Daten der „Nordic Skin Clinic & Shop“ – eine Kosmetikpraxis mit zwei Behandlerinnen und Onlineshop.",
-  "uiLanguageNote": "Das Dashboard im Video ist auf Dänisch. Aibooking gibt es auch auf Deutsch.",
+  "note": "Das Beispiel nutzt erfundene Daten der „Nordic Skin Clinic & Shop“ – eine Kosmetikpraxis mit zwei Behandlerinnen und Onlineshop. Das Video hat Untertitel; die Sprache lässt sich im Player wechseln.",
   "cta": "7 Tage kostenlos testen",
   "schema": {
     "name": "Aibooking Produktdemo: KI-Rezeption, Chat-Widget, Buchungen und Onlineshop in einem System",
     "description": "Ein einminütiger Rundgang durch das Aibooking-Dashboard: Einrichtung, Übersicht, Prompt Lab, Stimme, Wissensdatenbank, Buchungen per Chat und Telefon, Terminverschiebung, Gesprächsverlauf sowie Kalender- und Onlineshop-Integrationen."
   },
   "chapters": [
-    { "title": "Einrichtung Schritt für Schritt", "text": "Agent anlegen, Stimme wählen, Telefon und Kalender verbinden." },
-    { "title": "Übersicht", "text": "Gespräche, Buchungen, Conversion und Verbrauch auf einen Blick." },
-    { "title": "Ihre KI-Agenten", "text": "Ein Agent für die Website, einer fürs Telefon – mit einem Tab für alles." },
-    { "title": "Prompt Lab", "text": "Beschreiben Sie Ihr Unternehmen, die KI schreibt die Anweisungen des Agenten." },
-    { "title": "Stimme und Sprache", "text": "Wählen Sie eine natürliche Stimme für Anrufe." },
-    { "title": "Wissensdatenbank", "text": "Behandlungen, Preise, Öffnungszeiten, FAQ und Rückgaberegeln." },
-    { "title": "Chat-Widget auf der Website", "text": "Die Kundin fragt nach und bucht eine Hautanalyse direkt im Chat." },
-    { "title": "KI-Rezeption am Telefon", "text": "Die KI nimmt den Anruf an und verschiebt den Termin." },
-    { "title": "Verlauf und Buchungen", "text": "Jedes Gespräch wird mit Zusammenfassung, Transkript und Buchung gespeichert." },
-    { "title": "Kalender und Integrationen", "text": "Verbinden Sie Kalender, Shopify, CRM und Automatisierungen." },
-    { "title": "Onlineshop und Bestellstatus", "text": "Der Agent prüft den Lagerbestand und sagt, wann die Bestellung ankommt." },
-    { "title": "Alles in Aibooking", "text": "Chat, Telefon, Buchungen und Onlineshop – rund um die Uhr." }
+    {
+      "title": "Einrichtung Schritt für Schritt",
+      "text": "Agent anlegen, Stimme wählen, Telefon und Kalender verbinden."
+    },
+    {
+      "title": "Übersicht",
+      "text": "Gespräche, Buchungen, Conversion und Verbrauch auf einen Blick."
+    },
+    {
+      "title": "Ihre KI-Agenten",
+      "text": "Ein Agent für die Website, einer fürs Telefon – mit einem Tab für alles."
+    },
+    {
+      "title": "Prompt Lab",
+      "text": "Beschreiben Sie Ihr Unternehmen, die KI schreibt die Anweisungen des Agenten."
+    },
+    {
+      "title": "Stimme und Sprache",
+      "text": "Wählen Sie eine natürliche Stimme für Anrufe."
+    },
+    {
+      "title": "Wissensdatenbank",
+      "text": "Behandlungen, Preise, Öffnungszeiten, FAQ und Rückgaberegeln."
+    },
+    {
+      "title": "Chat-Widget auf der Website",
+      "text": "Die Kundin fragt nach und bucht eine Hautanalyse direkt im Chat."
+    },
+    {
+      "title": "KI-Rezeption am Telefon",
+      "text": "Die KI nimmt den Anruf an und verschiebt den Termin."
+    },
+    {
+      "title": "Verlauf und Buchungen",
+      "text": "Jedes Gespräch wird mit Zusammenfassung, Transkript und Buchung gespeichert."
+    },
+    {
+      "title": "Kalender und Integrationen",
+      "text": "Verbinden Sie Kalender, Shopify, CRM und Automatisierungen."
+    },
+    {
+      "title": "Onlineshop und Bestellstatus",
+      "text": "Der Agent prüft den Lagerbestand und sagt, wann die Bestellung ankommt."
+    },
+    {
+      "title": "Alles in Aibooking",
+      "text": "Chat, Telefon, Buchungen und Onlineshop – rund um die Uhr."
+    }
   ]
 }

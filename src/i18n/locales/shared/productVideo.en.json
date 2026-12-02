@@ -4,6 +4,8 @@
   "subtitle": "Follow a small clinic with an online shop – from setup and knowledge base to bookings from chat and phone, rescheduling and order status. All in one system.",
   "play": "Play the product video",
   "chaptersLabel": "Video chapters",
+  "showChapters": "Show video chapters",
+  "hideChapters": "Hide chapters",
   "chapterAt": "Jump to {{time}}: {{title}}",
   "note": "The example uses made-up data for “Nordic Skin Clinic & Shop” – a skincare clinic with two therapists and an online shop. The video has subtitles; you can switch language in the player.",
   "cta": "Try it free for 7 days",

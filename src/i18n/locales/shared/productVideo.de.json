@@ -4,6 +4,8 @@
   "subtitle": "Begleiten Sie eine kleine Praxis mit Onlineshop – von der Einrichtung und Wissensdatenbank bis zu Buchungen per Chat und Telefon, Terminverschiebungen und Bestellstatus. Alles in einem System.",
   "play": "Produktvideo abspielen",
   "chaptersLabel": "Kapitel im Video",
+  "showChapters": "Kapitel im Video anzeigen",
+  "hideChapters": "Kapitel ausblenden",
   "chapterAt": "Zu {{time}} springen: {{title}}",
   "note": "Das Beispiel nutzt erfundene Daten der „Nordic Skin Clinic & Shop“ – eine Kosmetikpraxis mit zwei Behandlerinnen und Onlineshop. Das Video hat Untertitel; die Sprache lässt sich im Player wechseln.",
   "cta": "7 Tage kostenlos testen",

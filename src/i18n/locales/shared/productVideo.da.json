@@ -4,6 +4,8 @@
   "subtitle": "Følg en lille klinik med webshop – fra opsætning og vidensbase til bookinger fra chat og telefon, ombookinger og ordrestatus. Alt sammen i ét system.",
   "play": "Afspil produktvideoen",
   "chaptersLabel": "Kapitler i videoen",
+  "showChapters": "Se kapitler i videoen",
+  "hideChapters": "Skjul kapitler",
   "chapterAt": "Spring til {{time}}: {{title}}",
   "note": "Eksemplet bruger fiktive data for “Nordic Skin Clinic & Shop” – en klinik med to behandlere og en webshop. Videoen har undertekster; du kan skifte sprog i afspilleren.",
   "cta": "Prøv det gratis i 7 dage",

@@ -32,6 +32,7 @@ import blogCtaEn from '../locales/shared/blogCta.en.json';
 import pageHeroEn from '../locales/shared/pageHero.en.json';
 import audioDemoEn from '../locales/shared/audioDemo.en.json';
 import priceEstimateEn from '../locales/shared/priceEstimate.en.json';
+import productVideoEn from '../locales/shared/productVideo.en.json';
 
 export default {
   common: commonEn,
@@ -66,4 +67,5 @@ export default {
   pageHero: pageHeroEn,
   audioDemo: audioDemoEn,
   priceEstimate: priceEstimateEn,
+  productVideo: productVideoEn,
 };

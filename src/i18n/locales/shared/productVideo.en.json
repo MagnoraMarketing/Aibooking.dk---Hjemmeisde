@@ -1,0 +1,29 @@
+{
+  "badge": "Product video · 1 min",
+  "title": "See the whole Aibooking dashboard in 1 minute",
+  "subtitle": "Follow a small clinic with an online shop – from setup and knowledge base to bookings from chat and phone, rescheduling and order status. All in one system.",
+  "play": "Play the product video",
+  "chaptersLabel": "Video chapters",
+  "chapterAt": "Jump to {{time}}: {{title}}",
+  "note": "The example uses made-up data for “Nordic Skin Clinic & Shop” – a skincare clinic with two therapists and an online shop.",
+  "uiLanguageNote": "The dashboard in the video is shown in Danish. You can use Aibooking in English too.",
+  "cta": "Try it free for 7 days",
+  "schema": {
+    "name": "Aibooking product demo: AI receptionist, chat widget, bookings and online shop in one system",
+    "description": "A one-minute walkthrough of the Aibooking dashboard: getting started, overview, Prompt Lab, voice, knowledge base, bookings via chat and phone, rescheduling, call history, calendar and online shop integrations."
+  },
+  "chapters": [
+    { "title": "Step-by-step setup", "text": "Create your agent, pick a voice, connect phone and calendar." },
+    { "title": "Overview", "text": "Conversations, bookings, conversion and usage in one place." },
+    { "title": "Your AI agents", "text": "One agent for your website, one for the phone – with a tab for everything." },
+    { "title": "Prompt Lab", "text": "Describe your business and the AI writes the agent's instructions." },
+    { "title": "Voice and language", "text": "Choose a natural-sounding voice for phone calls." },
+    { "title": "Knowledge base", "text": "Treatments, prices, opening hours, FAQs and return policy." },
+    { "title": "Chat widget on your website", "text": "A customer asks a question and books a skin consultation right in the chat." },
+    { "title": "AI receptionist on the phone", "text": "The AI answers the call and moves the customer's appointment." },
+    { "title": "History and bookings", "text": "Every conversation is saved with a summary, transcript and booking." },
+    { "title": "Calendar and integrations", "text": "Connect your calendar, Shopify, CRM and automation tools." },
+    { "title": "Online shop and order status", "text": "The agent checks stock and tells customers when their order arrives." },
+    { "title": "Everything in Aibooking", "text": "Chat, phone, bookings and online shop – around the clock." }
+  ]
+}

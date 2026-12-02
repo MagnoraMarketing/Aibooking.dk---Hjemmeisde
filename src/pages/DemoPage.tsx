@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import Navigation from '../components/Navigation';
 import BookingAudioDemo from '../components/BookingAudioDemo';
+import ProductVideo from '../components/ProductVideo';
 import PageHero from '../components/PageHero';
 import Footer from '../components/Footer';
 import AppQrSection from '../components/AppQrSection';
@@ -89,7 +90,8 @@ function DemoPage({ onNavigate }: DemoPageProps) {
         secondaryCta={null}
       />
 
-      {/* Real recorded example call (Danish only), right below the hero */}
+      {/* One-minute walkthrough of the dashboard, then a real recorded call */}
+      <ProductVideo pagePath="/demo" className="border-t border-white/10" />
       <BookingAudioDemo className="border-t border-white/10" />
 
       <section className="py-20 md:py-28 bg-white">

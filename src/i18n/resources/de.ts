@@ -32,6 +32,7 @@ import blogCtaDe from '../locales/shared/blogCta.de.json';
 import pageHeroDe from '../locales/shared/pageHero.de.json';
 import audioDemoDe from '../locales/shared/audioDemo.de.json';
 import priceEstimateDe from '../locales/shared/priceEstimate.de.json';
+import productVideoDe from '../locales/shared/productVideo.de.json';
 
 export default {
   common: commonDe,
@@ -66,4 +67,5 @@ export default {
   pageHero: pageHeroDe,
   audioDemo: audioDemoDe,
   priceEstimate: priceEstimateDe,
+  productVideo: productVideoDe,
 };

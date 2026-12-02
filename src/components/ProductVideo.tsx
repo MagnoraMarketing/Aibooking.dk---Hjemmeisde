@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Play, PlayCircle, ArrowRight, Film } from 'lucide-react';
+import { Play, PlayCircle, ArrowRight, Film, ChevronDown, ListVideo } from 'lucide-react';
 import type { SupportedLanguage } from '../i18n/config';
 import { buildLocalizedPath, localizedUrl } from '../utils/localePaths';
 import JsonLd from './JsonLd';
@@ -63,6 +63,10 @@ export default function ProductVideo({ pagePath, tone = 'dark', className = '' }
   const [started, setStarted] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [active, setActive] = useState(0);
+  // On phones and tablets the chapter list is folded away under a button, so
+  // it doesn't push the rest of the page down. On large screens it sits next
+  // to the video and is always shown.
+  const [chaptersOpen, setChaptersOpen] = useState(false);
 
   const dark = tone === 'dark';
   const pageUrl = localizedUrl(lang, pagePath);
@@ -214,15 +218,37 @@ export default function ProductVideo({ pagePath, tone = 'dark', className = '' }
           </div>
 
           <div className="lg:col-span-4">
-            <h3 className={`text-sm font-semibold uppercase tracking-wide mb-3 ${dark ? 'text-ink-400' : 'text-ink-500'}`}>{t('chaptersLabel')}</h3>
-            <ol className="space-y-1.5">
+            <button
+              type="button"
+              onClick={() => setChaptersOpen((open) => !open)}
+              aria-expanded={chaptersOpen}
+              aria-controls="produktvideo-kapitler"
+              className={`lg:hidden w-full flex items-center justify-between gap-3 rounded-xl px-4 py-3 font-semibold border transition-colors ${
+                dark ? 'bg-white/5 border-white/10 text-white hover:bg-white/10' : 'bg-white border-ink-200 text-ink-900 hover:bg-ink-50'
+              }`}
+            >
+              <span className="flex items-center gap-2">
+                <ListVideo className={`w-5 h-5 ${dark ? 'text-accent-300' : 'text-brand-600'}`} />
+                {chaptersOpen ? t('hideChapters') : t('showChapters')}
+                <span className={`text-sm font-normal ${dark ? 'text-ink-400' : 'text-ink-500'}`}>({chapters.length})</span>
+              </span>
+              <ChevronDown className={`w-5 h-5 shrink-0 transition-transform ${chaptersOpen ? 'rotate-180' : ''}`} />
+            </button>
+            <h3 className={`hidden lg:block text-sm font-semibold uppercase tracking-wide mb-3 ${dark ? 'text-ink-400' : 'text-ink-500'}`}>{t('chaptersLabel')}</h3>
+            <ol id="produktvideo-kapitler" aria-label={t('chaptersLabel')} className={`space-y-1.5 mt-3 lg:mt-0 ${chaptersOpen ? 'block' : 'hidden'} lg:block`}>
               {chapters.map((chapter, i) => {
                 const isActive = started && i === active;
                 return (
                   <li key={chapter.title}>
                     <button
                       type="button"
-                      onClick={() => playFrom(CHAPTER_STARTS[i])}
+                      onClick={() => {
+                        playFrom(CHAPTER_STARTS[i]);
+                        // On small screens the video is above the list: bring it into view.
+                        if (!window.matchMedia('(min-width: 1024px)').matches) {
+                          videoRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        }
+                      }}
                       aria-label={t('chapterAt', { time: formatTime(CHAPTER_STARTS[i]), title: chapter.title })}
                       aria-current={isActive ? 'step' : undefined}
                       className={`w-full text-left flex gap-3 rounded-xl px-3 py-2 transition-colors ${

@@ -4,6 +4,8 @@
   "subtitle": "Acompaña a una pequeña clínica con tienda online: desde la configuración y la base de conocimiento hasta las reservas por chat y teléfono, los cambios de cita y el estado de los pedidos. Todo en un solo sistema.",
   "play": "Reproducir el vídeo del producto",
   "chaptersLabel": "Capítulos del vídeo",
+  "showChapters": "Ver capítulos del vídeo",
+  "hideChapters": "Ocultar capítulos",
   "chapterAt": "Ir a {{time}}: {{title}}",
   "note": "El ejemplo usa datos ficticios de «Nordic Skin Clinic & Shop», una clínica estética con dos especialistas y tienda online. El vídeo tiene subtítulos; puedes cambiar el idioma en el reproductor.",
   "cta": "Pruébalo gratis 7 días",

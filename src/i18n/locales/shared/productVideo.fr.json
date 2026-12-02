@@ -4,6 +4,8 @@
   "subtitle": "Suivez un petit institut avec boutique en ligne : de la configuration et la base de connaissances jusqu’aux réservations par chat et par téléphone, aux changements de rendez-vous et au suivi des commandes. Le tout dans un seul système.",
   "play": "Lire la vidéo produit",
   "chaptersLabel": "Chapitres de la vidéo",
+  "showChapters": "Voir les chapitres de la vidéo",
+  "hideChapters": "Masquer les chapitres",
   "chapterAt": "Aller à {{time}} : {{title}}",
   "note": "L’exemple utilise des données fictives de « Nordic Skin Clinic & Shop », un institut de soins avec deux praticiennes et une boutique en ligne. La vidéo est sous-titrée ; vous pouvez changer de langue dans le lecteur.",
   "cta": "Essai gratuit de 7 jours",

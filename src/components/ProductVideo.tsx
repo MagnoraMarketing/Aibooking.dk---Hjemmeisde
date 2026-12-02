@@ -63,9 +63,8 @@ export default function ProductVideo({ pagePath, tone = 'dark', className = '' }
   const [started, setStarted] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [active, setActive] = useState(0);
-  // On phones and tablets the chapter list is folded away under a button, so
-  // it doesn't push the rest of the page down. On large screens it sits next
-  // to the video and is always shown.
+  // The chapter list is folded away under a button so it doesn't take up
+  // room until the visitor asks for it.
   const [chaptersOpen, setChaptersOpen] = useState(false);
 
   const dark = tone === 'dark';
@@ -223,7 +222,7 @@ export default function ProductVideo({ pagePath, tone = 'dark', className = '' }
               onClick={() => setChaptersOpen((open) => !open)}
               aria-expanded={chaptersOpen}
               aria-controls="produktvideo-kapitler"
-              className={`lg:hidden w-full flex items-center justify-between gap-3 rounded-xl px-4 py-3 font-semibold border transition-colors ${
+              className={`w-full flex items-center justify-between gap-3 rounded-xl px-4 py-3 font-semibold border transition-colors ${
                 dark ? 'bg-white/5 border-white/10 text-white hover:bg-white/10' : 'bg-white border-ink-200 text-ink-900 hover:bg-ink-50'
               }`}
             >
@@ -234,8 +233,7 @@ export default function ProductVideo({ pagePath, tone = 'dark', className = '' }
               </span>
               <ChevronDown className={`w-5 h-5 shrink-0 transition-transform ${chaptersOpen ? 'rotate-180' : ''}`} />
             </button>
-            <h3 className={`hidden lg:block text-sm font-semibold uppercase tracking-wide mb-3 ${dark ? 'text-ink-400' : 'text-ink-500'}`}>{t('chaptersLabel')}</h3>
-            <ol id="produktvideo-kapitler" aria-label={t('chaptersLabel')} className={`space-y-1.5 mt-3 lg:mt-0 ${chaptersOpen ? 'block' : 'hidden'} lg:block`}>
+            <ol id="produktvideo-kapitler" aria-label={t('chaptersLabel')} className={`space-y-1.5 mt-3 ${chaptersOpen ? 'block' : 'hidden'}`}>
               {chapters.map((chapter, i) => {
                 const isActive = started && i === active;
                 return (

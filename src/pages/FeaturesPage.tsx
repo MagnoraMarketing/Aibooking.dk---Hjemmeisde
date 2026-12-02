@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import Navigation from '../components/Navigation';
 import BookingAudioDemo from '../components/BookingAudioDemo';
+import ProductVideo from '../components/ProductVideo';
 import PageHero from '../components/PageHero';
 import Footer from '../components/Footer';
 import RelatedGuides from '../components/RelatedGuides';
@@ -111,6 +112,9 @@ function FeaturesPage({ onNavigate }: FeaturesPageProps) {
           </div>
         </div>
       </section>
+
+      {/* The dashboard in action, before the dashboard feature list */}
+      <ProductVideo pagePath="/funktioner" tone="light" />
 
       {/* Dashboard Section */}
       <section className="py-24 bg-white" id="dashboard">

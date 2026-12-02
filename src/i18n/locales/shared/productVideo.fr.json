@@ -1,0 +1,29 @@
+{
+  "badge": "Vidéo produit · 1 min",
+  "title": "Tout le tableau de bord Aibooking en 1 minute",
+  "subtitle": "Suivez un petit institut avec boutique en ligne : de la configuration et la base de connaissances jusqu’aux réservations par chat et par téléphone, aux changements de rendez-vous et au suivi des commandes. Le tout dans un seul système.",
+  "play": "Lire la vidéo produit",
+  "chaptersLabel": "Chapitres de la vidéo",
+  "chapterAt": "Aller à {{time}} : {{title}}",
+  "note": "L’exemple utilise des données fictives de « Nordic Skin Clinic & Shop », un institut de soins avec deux praticiennes et une boutique en ligne.",
+  "uiLanguageNote": "Le tableau de bord de la vidéo est en danois. Aibooking est aussi disponible en français.",
+  "cta": "Essai gratuit de 7 jours",
+  "schema": {
+    "name": "Démo Aibooking : réceptionniste IA, widget de chat, réservations et boutique en ligne dans un seul système",
+    "description": "Une visite d’une minute du tableau de bord Aibooking : prise en main, vue d’ensemble, Prompt Lab, voix, base de connaissances, réservations par chat et téléphone, changement de rendez-vous, historique des appels, intégrations agenda et boutique en ligne."
+  },
+  "chapters": [
+    { "title": "Configuration pas à pas", "text": "Créez l’agent, choisissez une voix, connectez téléphone et agenda." },
+    { "title": "Vue d’ensemble", "text": "Conversations, réservations, conversion et consommation au même endroit." },
+    { "title": "Vos agents IA", "text": "Un agent pour le site, un pour le téléphone – avec un onglet pour chaque réglage." },
+    { "title": "Prompt Lab", "text": "Décrivez votre activité, l’IA rédige les instructions de l’agent." },
+    { "title": "Voix et langue", "text": "Choisissez une voix naturelle pour les appels." },
+    { "title": "Base de connaissances", "text": "Soins, tarifs, horaires, FAQ et conditions de retour." },
+    { "title": "Widget de chat sur le site", "text": "La cliente pose sa question et réserve un diagnostic de peau dans le chat." },
+    { "title": "Réceptionniste IA au téléphone", "text": "L’IA prend l’appel et déplace le rendez-vous." },
+    { "title": "Historique et réservations", "text": "Chaque conversation est enregistrée avec résumé, transcription et réservation." },
+    { "title": "Agenda et intégrations", "text": "Connectez agenda, Shopify, CRM et outils d’automatisation." },
+    { "title": "Boutique en ligne et suivi de commande", "text": "L’agent vérifie le stock et indique quand la commande arrive." },
+    { "title": "Tout dans Aibooking", "text": "Chat, téléphone, réservations et boutique en ligne – 24 h/24." }
+  ]
+}

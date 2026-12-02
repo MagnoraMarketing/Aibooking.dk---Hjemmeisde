@@ -1,0 +1,29 @@
+{
+  "badge": "Produktvideo · 1 min",
+  "title": "Se hele Aibooking-backenden på 1 minut",
+  "subtitle": "Følg en lille klinik med webshop – fra opsætning og vidensbase til bookinger fra chat og telefon, ombookinger og ordrestatus. Alt sammen i ét system.",
+  "play": "Afspil produktvideoen",
+  "chaptersLabel": "Kapitler i videoen",
+  "chapterAt": "Spring til {{time}}: {{title}}",
+  "note": "Eksemplet bruger fiktive data for “Nordic Skin Clinic & Shop” – en klinik med to behandlere og en webshop.",
+  "uiLanguageNote": "",
+  "cta": "Prøv det gratis i 7 dage",
+  "schema": {
+    "name": "Aibooking.dk produktdemo: AI-receptionist, chat-widget, booking og webshop i ét system",
+    "description": "Et minuts gennemgang af Aibooking-backenden: kom i gang, overblik, Prompt Lab, stemme, vidensbase, booking via chat og telefon, ombooking, samtalehistorik, kalender- og webshopintegration."
+  },
+  "chapters": [
+    { "title": "Kom i gang trin for trin", "text": "Opret agenten, vælg stemme, forbind telefon og kalender." },
+    { "title": "Overblik", "text": "Samtaler, bookinger, konvertering og forbrug samlet ét sted." },
+    { "title": "Dine AI-agenter", "text": "Én agent til hjemmesiden, én til telefonen – med faner til alt." },
+    { "title": "Prompt Lab", "text": "Beskriv virksomheden, så skriver AI'en agentens instruktioner." },
+    { "title": "Stemme og sprog", "text": "Vælg en naturlig dansk stemme til telefonen." },
+    { "title": "Vidensbase", "text": "Behandlinger, priser, åbningstider, FAQ og returregler." },
+    { "title": "Chat-widget på hjemmesiden", "text": "Kunden spørger og booker en hudanalyse direkte i chatten." },
+    { "title": "AI-receptionist i telefonen", "text": "AI'en tager opkaldet og flytter kundens tid." },
+    { "title": "Historik og bookinger", "text": "Hver samtale gemmes med resumé, transskription og booking." },
+    { "title": "Kalender og integrationer", "text": "Forbind kalender, Shopify, CRM og automatisering." },
+    { "title": "Webshop og ordrestatus", "text": "Agenten tjekker lager og fortæller, hvornår ordren kommer." },
+    { "title": "Alt samlet i Aibooking", "text": "Chat, telefon, booking og webshop – døgnet rundt." }
+  ]
+}

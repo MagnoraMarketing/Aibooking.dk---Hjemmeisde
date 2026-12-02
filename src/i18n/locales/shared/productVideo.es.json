@@ -5,25 +5,60 @@
   "play": "Reproducir el vídeo del producto",
   "chaptersLabel": "Capítulos del vídeo",
   "chapterAt": "Ir a {{time}}: {{title}}",
-  "note": "El ejemplo usa datos ficticios de «Nordic Skin Clinic & Shop», una clínica estética con dos especialistas y tienda online.",
-  "uiLanguageNote": "El panel del vídeo aparece en danés. Aibooking también está disponible en español.",
+  "note": "El ejemplo usa datos ficticios de «Nordic Skin Clinic & Shop», una clínica estética con dos especialistas y tienda online. El vídeo tiene subtítulos; puedes cambiar el idioma en el reproductor.",
   "cta": "Pruébalo gratis 7 días",
   "schema": {
     "name": "Demo de Aibooking: recepcionista con IA, widget de chat, reservas y tienda online en un solo sistema",
     "description": "Un recorrido de un minuto por el panel de Aibooking: primeros pasos, resumen, Prompt Lab, voz, base de conocimiento, reservas por chat y teléfono, cambios de cita, historial de llamadas e integraciones con calendario y tienda online."
   },
   "chapters": [
-    { "title": "Configuración paso a paso", "text": "Crea el agente, elige la voz y conecta teléfono y calendario." },
-    { "title": "Resumen", "text": "Conversaciones, reservas, conversión y consumo en un solo lugar." },
-    { "title": "Tus agentes de IA", "text": "Un agente para la web y otro para el teléfono, con una pestaña para cada cosa." },
-    { "title": "Prompt Lab", "text": "Describe tu negocio y la IA redacta las instrucciones del agente." },
-    { "title": "Voz e idioma", "text": "Elige una voz natural para atender las llamadas." },
-    { "title": "Base de conocimiento", "text": "Tratamientos, precios, horarios, preguntas frecuentes y devoluciones." },
-    { "title": "Widget de chat en la web", "text": "El cliente pregunta y reserva un análisis de piel desde el chat." },
-    { "title": "Recepcionista con IA al teléfono", "text": "La IA atiende la llamada y cambia la cita del cliente." },
-    { "title": "Historial y reservas", "text": "Cada conversación se guarda con resumen, transcripción y reserva." },
-    { "title": "Calendario e integraciones", "text": "Conecta tu calendario, Shopify, CRM y herramientas de automatización." },
-    { "title": "Tienda online y estado del pedido", "text": "El agente consulta el stock y le dice al cliente cuándo llega su pedido." },
-    { "title": "Todo en Aibooking", "text": "Chat, teléfono, reservas y tienda online, las 24 horas." }
+    {
+      "title": "Configuración paso a paso",
+      "text": "Crea el agente, elige la voz y conecta teléfono y calendario."
+    },
+    {
+      "title": "Resumen",
+      "text": "Conversaciones, reservas, conversión y consumo en un solo lugar."
+    },
+    {
+      "title": "Tus agentes de IA",
+      "text": "Un agente para la web y otro para el teléfono, con una pestaña para cada cosa."
+    },
+    {
+      "title": "Prompt Lab",
+      "text": "Describe tu negocio y la IA redacta las instrucciones del agente."
+    },
+    {
+      "title": "Voz e idioma",
+      "text": "Elige una voz natural para atender las llamadas."
+    },
+    {
+      "title": "Base de conocimiento",
+      "text": "Tratamientos, precios, horarios, preguntas frecuentes y devoluciones."
+    },
+    {
+      "title": "Widget de chat en la web",
+      "text": "El cliente pregunta y reserva un análisis de piel desde el chat."
+    },
+    {
+      "title": "Recepcionista con IA al teléfono",
+      "text": "La IA atiende la llamada y cambia la cita del cliente."
+    },
+    {
+      "title": "Historial y reservas",
+      "text": "Cada conversación se guarda con resumen, transcripción y reserva."
+    },
+    {
+      "title": "Calendario e integraciones",
+      "text": "Conecta tu calendario, Shopify, CRM y herramientas de automatización."
+    },
+    {
+      "title": "Tienda online y estado del pedido",
+      "text": "El agente consulta el stock y le dice al cliente cuándo llega su pedido."
+    },
+    {
+      "title": "Todo en Aibooking",
+      "text": "Chat, teléfono, reservas y tienda online, las 24 horas."
+    }
   ]
 }

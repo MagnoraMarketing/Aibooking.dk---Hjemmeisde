@@ -6,13 +6,22 @@ import { buildLocalizedPath, localizedUrl } from '../utils/localePaths';
 import JsonLd from './JsonLd';
 
 // One-minute walkthrough of the Aibooking dashboard with a fictional clinic
-// and online shop. The video itself has no speech or on-screen captions
-// (only quiet music), so it works for every language; what it shows is
-// explained by the chapter list and the chapter label over the video, both in
-// the page's language.
+// and online shop. There is one recording per site language: the dashboard,
+// the example website, the chat and the phone call are all shown in that
+// language (prices in DKK for Danish, EUR otherwise). The video has no speech,
+// only quiet music; subtitles in the page's language are switched on by
+// default, and the other languages can be picked in the player.
 
-const VIDEO_SRC = '/video/aibooking-produktdemo.mp4';
-const POSTER_SRC = '/video/aibooking-produktdemo.jpg';
+const LANGUAGES: { lang: SupportedLanguage; label: string }[] = [
+  { lang: 'da', label: 'Dansk' },
+  { lang: 'en', label: 'English' },
+  { lang: 'es', label: 'Español' },
+  { lang: 'de', label: 'Deutsch' },
+  { lang: 'fr', label: 'Français' },
+];
+const videoSrc = (lang: SupportedLanguage) => `/video/aibooking-produktdemo-${lang}.mp4`;
+const posterSrc = (lang: SupportedLanguage) => `/video/aibooking-produktdemo-${lang}.jpg`;
+const captionsSrc = (lang: SupportedLanguage) => `/video/aibooking-produktdemo-${lang}.vtt`;
 const DURATION_SECONDS = 60;
 const UPLOAD_DATE = '2026-12-02';
 
@@ -58,17 +67,17 @@ export default function ProductVideo({ pagePath, tone = 'dark', className = '' }
   const dark = tone === 'dark';
   const pageUrl = localizedUrl(lang, pagePath);
   const trialHref = buildLocalizedPath(lang, '/proeveperiode');
-  const uiLanguageNote = t('uiLanguageNote');
 
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'VideoObject',
     name: t('schema.name'),
     description: t('schema.description'),
-    thumbnailUrl: [`https://www.aibooking.dk${POSTER_SRC}`],
+    thumbnailUrl: [`https://www.aibooking.dk${posterSrc(lang)}`],
     uploadDate: UPLOAD_DATE,
     duration: 'PT1M',
-    contentUrl: `https://www.aibooking.dk${VIDEO_SRC}`,
+    inLanguage: lang,
+    contentUrl: `https://www.aibooking.dk${videoSrc(lang)}`,
     hasPart: chapters.map((chapter, i) => ({
       '@type': 'Clip',
       name: chapter.title,
@@ -104,7 +113,8 @@ export default function ProductVideo({ pagePath, tone = 'dark', className = '' }
       video.removeEventListener('pause', onPause);
       video.removeEventListener('ended', onPause);
     };
-  }, []);
+    // The <video> is re-created when the language changes (see its key).
+  }, [lang]);
 
   function playFrom(seconds?: number) {
     const video = videoRef.current;
@@ -153,15 +163,27 @@ export default function ProductVideo({ pagePath, tone = 'dark', className = '' }
               </div>
               <div className="relative bg-ink-900 aspect-video">
                 <video
+                  key={lang}
                   ref={videoRef}
                   className="absolute inset-0 w-full h-full"
-                  src={VIDEO_SRC}
-                  poster={POSTER_SRC}
+                  src={videoSrc(lang)}
+                  poster={posterSrc(lang)}
                   preload="none"
                   playsInline
                   controls={started}
                   aria-label={t('schema.name')}
-                />
+                >
+                  {LANGUAGES.map((option) => (
+                    <track
+                      key={option.lang}
+                      kind="subtitles"
+                      src={captionsSrc(option.lang)}
+                      srcLang={option.lang}
+                      label={option.label}
+                      default={option.lang === lang}
+                    />
+                  ))}
+                </video>
                 {!started && (
                   <button
                     type="button"
@@ -187,7 +209,7 @@ export default function ProductVideo({ pagePath, tone = 'dark', className = '' }
               </div>
             </div>
             <p className={`mt-4 text-sm ${dark ? 'text-ink-400' : 'text-ink-500'}`}>
-              {t('note')}{uiLanguageNote ? ` ${uiLanguageNote}` : ''}
+              {t('note')}
             </p>
           </div>
 

@@ -101,6 +101,14 @@ function Footer({ onNavigate = () => {} }: FooterProps) {
                 </PageLink>
               </li>
               <li>
+                <PageLink page="videos"
+                  onClick={() => onNavigate('videos')}
+                  className="hover:text-brand-400 transition-colors"
+                >
+                  {t('footer.videos')}
+                </PageLink>
+              </li>
+              <li>
                 <PageLink page="app"
                   onClick={() => onNavigate('app')}
                   className="hover:text-brand-400 transition-colors"

@@ -47,7 +47,8 @@ const routeMap = {
   'ShopifyPage.tsx': '/shopify',
   'RestaurantPage.tsx': '/restaurant',
   'PriceEstimatePage.tsx': '/prisberegner',
-  'BlogPage.tsx': '/blog'
+  'BlogPage.tsx': '/blog',
+  'VideosPage.tsx': '/videoer'
 };
 
 const priorityMap = {
@@ -71,6 +72,7 @@ const priorityMap = {
   '/proeveperiode': 0.9,
   '/kontakt': 0.6,
   '/om-aibooking': 0.6,
+  '/videoer': 0.7,
   '/privatlivspolitik': 0.4,
   '/vilkaar': 0.4
 };
@@ -93,6 +95,7 @@ const changefreqMap = {
   '/proeveperiode': 'weekly',
   '/kontakt': 'monthly',
   '/om-aibooking': 'monthly',
+  '/videoer': 'monthly',
   '/privatlivspolitik': 'yearly',
   '/vilkaar': 'yearly'
 };

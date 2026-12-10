@@ -22,7 +22,7 @@ const PAGE_NAMESPACES = [
   'healthcarePage', 'craftsmanPage', 'officePage', 'integrationsPage',
   'aboutPage', 'contactPage', 'demoPage', 'termsPage', 'privacyPage',
   'blogPage', 'blogCategoryPage', 'blogPostPage', 'trialPage',
-  'inboundOutboundPage', 'appPage', 'salonPage', 'shopifyPage', 'restaurantPage', 'aiReceptionistPage',
+  'inboundOutboundPage', 'appPage', 'salonPage', 'shopifyPage', 'restaurantPage', 'aiReceptionistPage', 'videosPage',
 ] as const;
 
 // Namespaces for components rendered on more than one page, so the two copies

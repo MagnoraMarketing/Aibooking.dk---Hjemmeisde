@@ -24,6 +24,7 @@ import salonPageFr from '../locales/pages/salonPage.fr.json';
 import shopifyPageFr from '../locales/pages/shopifyPage.fr.json';
 import restaurantPageFr from '../locales/pages/restaurantPage.fr.json';
 import aiReceptionistPageFr from '../locales/pages/aiReceptionistPage.fr.json';
+import videosPageFr from '../locales/pages/videosPage.fr.json';
 import clinicDashboardFr from '../locales/shared/clinicDashboard.fr.json';
 import agencyDashboardFr from '../locales/shared/agencyDashboard.fr.json';
 import widgetCapabilitiesSEOFr from '../locales/shared/widgetCapabilitiesSEO.fr.json';
@@ -60,6 +61,7 @@ export default {
   shopifyPage: shopifyPageFr,
   restaurantPage: restaurantPageFr,
   aiReceptionistPage: aiReceptionistPageFr,
+  videosPage: videosPageFr,
   clinicDashboard: clinicDashboardFr,
   agencyDashboard: agencyDashboardFr,
   widgetCapabilitiesSEO: widgetCapabilitiesSEOFr,

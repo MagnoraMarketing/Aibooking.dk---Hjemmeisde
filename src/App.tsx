@@ -12,6 +12,7 @@ import EcommercePage from './pages/EcommercePage';
 import FeaturesPage from './pages/FeaturesPage';
 import ContactPage from './pages/ContactPage';
 import AboutPage from './pages/AboutPage';
+import VideosPage from './pages/VideosPage';
 import TermsPage from './pages/TermsPage';
 import PrivacyPage from './pages/PrivacyPage';
 import WidgetPage from './pages/WidgetPage';
@@ -34,7 +35,7 @@ import { blogRedirects, getCategoryBySlug, getPostBySlug } from './content/blog'
 import { loadBlogTranslations } from './content/blogTranslations';
 import { loadBlogLanguage } from './content/blog';
 
-type PageType = 'home' | 'widget' | 'inbound-outbound' | 'integrations' | 'industries' | 'demo' | 'healthcare' | 'craftsman' | 'office' | 'ecommerce' | 'features' | 'contact' | 'about' | 'terms' | 'privacy' | 'blog' | 'blog-category' | 'blog-post' | 'trial' | 'app' | 'salon' | 'shopify' | 'restaurant' | 'quote';
+type PageType = 'home' | 'widget' | 'inbound-outbound' | 'integrations' | 'industries' | 'demo' | 'healthcare' | 'craftsman' | 'office' | 'ecommerce' | 'features' | 'contact' | 'about' | 'terms' | 'privacy' | 'blog' | 'blog-category' | 'blog-post' | 'trial' | 'app' | 'salon' | 'shopify' | 'restaurant' | 'quote' | 'videos';
 
 // Danish-worded paths (canonical, unprefixed). Language prefixes are
 // stripped/added separately via splitLocalizedPath/buildLocalizedPath.
@@ -45,7 +46,7 @@ const pathMap: Record<string, PageType> = {
   '/kontakt': 'contact', '/om-aibooking': 'about', '/vilkaar': 'terms',
   '/privatlivspolitik': 'privacy', '/blog': 'blog', '/proeveperiode': 'trial',
   '/app': 'app', '/frisoer': 'salon', '/shopify': 'shopify', '/restaurant': 'restaurant',
-  '/prisberegner': 'quote'
+  '/prisberegner': 'quote', '/videoer': 'videos'
 };
 
 const pageMap: Record<PageType, string> = {
@@ -55,7 +56,7 @@ const pageMap: Record<PageType, string> = {
   'contact': '/kontakt', 'about': '/om-aibooking', 'terms': '/vilkaar',
   'privacy': '/privatlivspolitik', 'blog': '/blog', 'blog-category': '/blog/category',
   'blog-post': '/blog', 'trial': '/proeveperiode', 'app': '/app', 'salon': '/frisoer', 'shopify': '/shopify', 'restaurant': '/restaurant',
-  'quote': '/prisberegner'
+  'quote': '/prisberegner', 'videos': '/videoer'
 };
 
 // Resolve a Danish-worded path to the page (and blog slug) it renders.
@@ -152,6 +153,7 @@ function App() {
        : currentPage === 'features' ? <FeaturesPage onNavigate={handleNavigate} />
        : currentPage === 'contact' ? <ContactPage onNavigate={handleNavigate} />
        : currentPage === 'about' ? <AboutPage onNavigate={handleNavigate} />
+       : currentPage === 'videos' ? <VideosPage onNavigate={handleNavigate} />
        : currentPage === 'terms' ? <TermsPage onNavigate={handleNavigate} />
        : currentPage === 'privacy' ? <PrivacyPage onNavigate={handleNavigate} />
        : currentPage === 'blog' ? <BlogPage onNavigate={handleNavigate} />

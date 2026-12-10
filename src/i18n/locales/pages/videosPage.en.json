@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Videos and guides for the AI receptionist",
+    "description": "Short video guides to Aibooking: create an AI agent, knowledge base, website widget, phone, calendar booking and Shopify – with sample data.",
+    "keywords": "ai receptionist video, ai receptionist setup guide, ai chat widget tutorial, ai phone answering setup, ai booking calendar, shopify ai customer service"
+  },
+  "breadcrumb": { "home": "Home", "videos": "Videos" },
+  "hero": {
+    "badge": "Videos & guides",
+    "title": "See how it works –",
+    "highlight": "in under a minute per topic",
+    "subtitle": "Short video guides for every part of Aibooking: from creating your account to the agent booking appointments, moving them and answering order-status questions. All data in the videos is sample data."
+  },
+  "guides": {
+    "badge": "Step-by-step guides",
+    "title": "A guide for every part of the dashboard",
+    "subtitle": "Eight short videos with on-screen text and no sound. Watch them in order or jump straight to the one you need.",
+    "play": "Play",
+    "languageLabel": "Video language:",
+    "stepsLabel": "What the video shows",
+    "items": [
+      { "title": "Getting started", "description": "Create an account in under a minute, follow the four-step checklist and get to know your dashboard.", "steps": ["Sign up with company name and email", "The checklist: agent, knowledge, calendar, go live", "The dashboard: conversations, bookings and minutes"] },
+      { "title": "Create your AI agent", "description": "Name the agent, pick a language, choose widget or phone, generate a prompt and pick a female or male voice.", "steps": ["Name, language and type", "Generate a prompt in one click", "Pick a voice and test the agent in your browser"] },
+      { "title": "The knowledge base", "description": "Teach the agent your business: pull in your website, upload a PDF price list or write your own notes.", "steps": ["Fetch your website from a URL", "PDFs and text in one place", "The agent answers with your prices and terms"] },
+      { "title": "Chat and voice widget", "description": "Set the colour, greeting and features, copy one line of code and watch the widget answer customers on your site.", "steps": ["Colour, greeting, chat, dictation and voice", "Embed code that works on any platform", "The widget live on your website"] },
+      { "title": "Phone agent", "description": "Buy a local number or bring your own, decide when the agent answers and listen in on the first call.", "steps": ["Buy a number or use your own", "All calls, after hours or when busy", "A first call that ends in a booking"] },
+      { "title": "Bookings in your calendar", "description": "Connect Google Calendar, Outlook or Cal.com and watch the agent book and move appointments straight into your calendar.", "steps": ["Connect a calendar and pick appointment types", "Book, move and cancel – always after verification", "A booking and a reschedule in the calendar"] },
+      { "title": "Shopify and online shop", "description": "Connect your store with read-only access and let the agent answer product and order-status questions – customers still buy in your shop.", "steps": ["Connect Shopify with read-only access", "Product questions with stock and delivery", "Order status and tracking"] },
+      { "title": "Conversations and insights", "description": "Every conversation is saved with a summary, recording and transcript, so you can see what the agent did – and how much.", "steps": ["All conversations with their outcome", "Recording and transcript", "Week-by-week trend"] }
+    ]
+  },
+  "presentation": {
+    "title": "The whole concept in four minutes"
+  },
+  "about": {
+    "title": "For anyone who wants to see it before trying it",
+    "paragraphs": [
+      "Aibooking is an AI receptionist for small and medium-sized businesses. It answers the phone, the chat and voice on your website, books and moves appointments in your calendar and answers product and order questions from your Shopify store – around the clock.",
+      "These videos show the key steps in the dashboard exactly as you will see them when you open an account. The company, customers and numbers are made up, but the buttons, tabs and features are the real ones. The agent always introduces itself as an AI, so your customers know who they are talking to.",
+      "Once you have watched them, you can try everything free for 7 days with no contract. Most people have their first agent ready in under 10 minutes."
+    ],
+    "cta": "Start free trial"
+  },
+  "schema": {
+    "listName": "Aibooking video guides",
+    "description": "Aibooking video guide: {{title}}. {{description}}"
+  }
+}

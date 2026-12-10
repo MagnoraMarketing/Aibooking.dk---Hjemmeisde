@@ -1,91 +1,136 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Play, Pause, ArrowRight, Headphones, CheckCircle2, Phone } from 'lucide-react';
-import type { SupportedLanguage } from '../i18n/config';
+import { Play, Pause, ArrowRight, Headphones, CheckCircle2, Phone, Languages, FileText, Calendar, ShoppingBag } from 'lucide-react';
 import { buildLocalizedPath } from '../utils/localePaths';
 import { DEMO_PHONE_DISPLAY, DEMO_PHONE_TEL } from '../utils/demoPhone';
+import { VIDEO_LANGUAGES, usePageLanguage, useVideoLanguage, type VideoLanguage } from '../utils/videoLanguage';
+import { AUDIO_EXAMPLES, audioExampleSrc, type AudioTrack } from '../content/audioExamples';
 import JsonLd from './JsonLd';
 
-// A real recorded example call where the AI books a job for a craftsman, so
-// visitors can hear the voice quality. The recording is in Danish; the other
-// languages say so next to the player.
+// Two example conversations, one recording per language: a plumbing firm
+// where a customer books a visit and later moves it, and an online shop
+// where a customer asks about a product and an order. They are made with AI
+// voices and fictional customers; the AI introduces itself as an AI and the
+// only email address spoken is our own. The player follows the page language
+// (Portuguese on English pages for Portuguese browsers) and has a language
+// picker. Duration, chapters and waveform come from src/content/audioExamples.ts;
+// the transcript is fetched only when it is opened.
 
-const AUDIO_SRC = '/audio/eksempel-booking.mp3';
-const DURATION_SECONDS = 398;
-const DURATION_ISO = 'PT6M38S';
+const TRACKS: AudioTrack[] = ['booking', 'webshop'];
+const AVAILABLE = VIDEO_LANGUAGES.filter((option) => TRACKS.every((track) => AUDIO_EXAMPLES[track][option.lang]));
 
-// Loudness peaks of the recording (one per bar), used to draw the waveform
-// without decoding the audio in the browser.
-const PEAKS = [
-  0.08, 0.1, 0.09, 0.1, 0.06, 0.08, 0.09, 0.11, 0.11, 0.06, 0.09, 0.08, 0.06, 0.0, 0.0, 0.0,
-  0.07, 0.06, 0.09, 0.06, 0.1, 0.07, 0.07, 0.04, 0.0, 0.0, 0.08, 0.07, 0.06, 0.0, 0.0, 0.0,
-  0.0, 0.08, 0.09, 0.08, 0.05, 0.01, 0.0, 0.0, 0.0, 0.0, 0.1, 0.1, 0.08, 0.1, 0.11, 0.03,
-  0.08, 0.09, 0.11, 0.06, 0.08, 0.1, 0.12, 0.09, 0.04, 0.0, 0.08, 0.1, 0.1, 0.08, 0.09, 0.06,
-];
-const MAX_PEAK = Math.max(...PEAKS);
-
-const audioSchema = (name: string, description: string) => ({
-  '@context': 'https://schema.org',
-  '@type': 'AudioObject',
-  name,
-  description,
-  contentUrl: `https://www.aibooking.dk${AUDIO_SRC}`,
-  encodingFormat: 'audio/mpeg',
-  duration: DURATION_ISO,
-  inLanguage: 'da',
-});
+interface TranscriptLine { speaker: 'ai' | 'c'; text: string; start: number }
 
 function formatTime(seconds: number) {
   const s = Math.max(0, Math.floor(seconds));
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 }
 
-function AudioPlayer({ dark }: { dark: boolean }) {
+function availableLanguage(lang: VideoLanguage): VideoLanguage {
+  if (AVAILABLE.some((option) => option.lang === lang)) return lang;
+  return AVAILABLE.some((option) => option.lang === 'en') ? 'en' : AVAILABLE[0].lang;
+}
+
+function useAudioSchema(track: AudioTrack) {
   const { t } = useTranslation('audioDemo');
+  const pageLang = usePageLanguage();
+  const lang = availableLanguage(pageLang);
+  const meta = AUDIO_EXAMPLES[track][lang];
+  if (!meta) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'AudioObject',
+    name: t(`schema.${track}.name`),
+    description: t(`schema.${track}.description`),
+    contentUrl: `https://www.aibooking.dk${audioExampleSrc(track, lang)}`,
+    encodingFormat: 'audio/mpeg',
+    duration: `PT${Math.floor(meta.duration / 60)}M${Math.round(meta.duration % 60)}S`,
+    inLanguage: lang,
+  };
+}
+
+function AudioPlayer({ dark, initialTrack }: { dark: boolean; initialTrack: AudioTrack }) {
+  const { t } = useTranslation('audioDemo');
+  const [pickedLang, setLang] = useVideoLanguage();
+  const lang = availableLanguage(pickedLang);
+  const [track, setTrack] = useState<AudioTrack>(initialTrack);
+  const meta = AUDIO_EXAMPLES[track][lang]!;
   const audioRef = useRef<HTMLAudioElement>(null);
+  const resume = useRef(false);
   const [playing, setPlaying] = useState(false);
   const [current, setCurrent] = useState(0);
-  const [duration, setDuration] = useState(DURATION_SECONDS);
+  const [showTranscript, setShowTranscript] = useState(false);
+  const [transcript, setTranscript] = useState<{ key: string; lines: TranscriptLine[] } | null>(null);
+  const duration = meta.duration;
+  const maxPeak = Math.max(...meta.peaks);
+  const key = `${track}-${lang}`;
 
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
     const onTime = () => setCurrent(audio.currentTime);
-    const onMeta = () => Number.isFinite(audio.duration) && setDuration(audio.duration);
     const onPlay = () => setPlaying(true);
     const onPause = () => setPlaying(false);
     audio.addEventListener('timeupdate', onTime);
-    audio.addEventListener('loadedmetadata', onMeta);
     audio.addEventListener('play', onPlay);
     audio.addEventListener('pause', onPause);
     audio.addEventListener('ended', onPause);
+    setCurrent(0);
+    // Keep playing when the visitor switches example or language mid-play.
+    if (resume.current) {
+      resume.current = false;
+      void audio.play().catch(() => {});
+    }
     return () => {
       audio.removeEventListener('timeupdate', onTime);
-      audio.removeEventListener('loadedmetadata', onMeta);
       audio.removeEventListener('play', onPlay);
       audio.removeEventListener('pause', onPause);
       audio.removeEventListener('ended', onPause);
     };
-  }, []);
+  }, [key]);
+
+  useEffect(() => {
+    if (!showTranscript || transcript?.key === key) return;
+    let cancelled = false;
+    fetch(audioExampleSrc(track, lang).replace(/\.mp3$/, '.json'))
+      .then((response) => response.json())
+      .then((data: { lines: TranscriptLine[] }) => {
+        if (!cancelled) setTranscript({ key, lines: data.lines });
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [showTranscript, key, track, lang, transcript?.key]);
 
   const toggle = () => {
     const audio = audioRef.current;
     if (!audio) return;
-    if (audio.paused) {
-      void audio.play();
-    } else {
-      audio.pause();
-    }
+    if (audio.paused) void audio.play();
+    else audio.pause();
   };
 
-  const seekTo = (fraction: number) => {
+  const seekTo = (seconds: number) => {
     const audio = audioRef.current;
     if (!audio) return;
-    audio.currentTime = Math.min(Math.max(fraction, 0), 1) * duration;
+    audio.currentTime = Math.min(Math.max(seconds, 0), duration);
     setCurrent(audio.currentTime);
   };
 
+  const switchTo = (nextTrack: AudioTrack, nextLang: VideoLanguage) => {
+    resume.current = playing;
+    setTrack(nextTrack);
+    setLang(nextLang);
+  };
+
   const progress = duration ? current / duration : 0;
+  const muted = dark ? 'text-ink-400' : 'text-ink-600';
+  const chip = (active: boolean) =>
+    `px-2.5 py-1 rounded-full text-xs font-semibold border transition-colors ${
+      active
+        ? dark ? 'bg-accent-400 text-ink-950 border-accent-400' : 'bg-brand-600 text-white border-brand-600'
+        : dark ? 'border-white/15 text-ink-200 hover:bg-white/10' : 'border-ink-200 text-ink-700 hover:bg-ink-50'
+    }`;
 
   return (
     <div
@@ -95,7 +140,30 @@ function AudioPlayer({ dark }: { dark: boolean }) {
           : 'bg-white border border-ink-200 rounded-3xl p-5 sm:p-6 shadow-lg'
       }
     >
-      <audio ref={audioRef} src={AUDIO_SRC} preload="metadata" />
+      <div className="grid grid-cols-2 gap-2 mb-5" role="group">
+        {TRACKS.map((option) => {
+          const Icon = option === 'booking' ? Calendar : ShoppingBag;
+          const active = option === track;
+          return (
+            <button
+              key={option}
+              type="button"
+              onClick={() => switchTo(option, lang)}
+              aria-pressed={active}
+              className={`flex items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-sm font-semibold border transition-colors ${
+                active
+                  ? dark ? 'bg-white text-ink-950 border-white' : 'bg-ink-900 text-white border-ink-900'
+                  : dark ? 'border-white/15 text-ink-200 hover:bg-white/10' : 'border-ink-200 text-ink-700 hover:bg-ink-50'
+              }`}
+            >
+              <Icon className="w-4 h-4 shrink-0" />
+              <span className="truncate">{t(`tracks.${option}.label`)}</span>
+            </button>
+          );
+        })}
+      </div>
+
+      <audio key={key} ref={audioRef} src={audioExampleSrc(track, lang)} preload="none" lang={lang} />
       <div className="flex items-center gap-4 sm:gap-5">
         <button
           type="button"
@@ -112,9 +180,7 @@ function AudioPlayer({ dark }: { dark: boolean }) {
         </button>
 
         <div className="flex-1 min-w-0">
-          <div className={`text-sm font-semibold mb-2 ${dark ? 'text-white' : 'text-ink-900'}`}>
-            {t('player.title')}
-          </div>
+          <div className={`text-sm font-semibold mb-2 ${dark ? 'text-white' : 'text-ink-900'}`}>{t(`tracks.${track}.title`)}</div>
           <div
             role="slider"
             tabIndex={0}
@@ -125,11 +191,11 @@ function AudioPlayer({ dark }: { dark: boolean }) {
             aria-valuetext={t('player.of', { current: formatTime(current), total: formatTime(duration) })}
             onClick={(e) => {
               const rect = e.currentTarget.getBoundingClientRect();
-              seekTo((e.clientX - rect.left) / rect.width);
+              seekTo(((e.clientX - rect.left) / rect.width) * duration);
             }}
             onKeyDown={(e) => {
-              if (e.key === 'ArrowRight') seekTo((current + 10) / duration);
-              if (e.key === 'ArrowLeft') seekTo((current - 10) / duration);
+              if (e.key === 'ArrowRight') seekTo(current + 10);
+              if (e.key === 'ArrowLeft') seekTo(current - 10);
               if (e.key === ' ' || e.key === 'Enter') {
                 e.preventDefault();
                 toggle();
@@ -137,9 +203,9 @@ function AudioPlayer({ dark }: { dark: boolean }) {
             }}
             className="flex items-center gap-[2px] h-12 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 rounded"
           >
-            {PEAKS.map((peak, i) => {
-              const played = (i + 0.5) / PEAKS.length <= progress;
-              const height = 12 + (peak / MAX_PEAK) * 88;
+            {meta.peaks.map((peak, i) => {
+              const played = (i + 0.5) / meta.peaks.length <= progress;
+              const height = 12 + (peak / maxPeak) * 88;
               return (
                 <span
                   key={i}
@@ -151,12 +217,72 @@ function AudioPlayer({ dark }: { dark: boolean }) {
               );
             })}
           </div>
-          <div className={`flex justify-between text-xs mt-2 tabular-nums ${dark ? 'text-ink-400' : 'text-ink-600'}`}>
+          <div className={`flex justify-between text-xs mt-2 tabular-nums ${muted}`}>
             <span>{formatTime(current)}</span>
             <span>{formatTime(duration)}</span>
           </div>
         </div>
       </div>
+
+      <div className="mt-4 flex flex-wrap gap-2" aria-label={t('player.chapters')}>
+        {meta.chapters.map((chapter) => (
+          <button
+            key={chapter.title}
+            type="button"
+            onClick={() => {
+              seekTo(chapter.start);
+              void audioRef.current?.play().catch(() => {});
+            }}
+            className={chip(current >= chapter.start && meta.chapters.every((c) => c.start <= chapter.start || current < c.start))}
+          >
+            {formatTime(chapter.start)} · {chapter.title}
+          </button>
+        ))}
+      </div>
+
+      <div className={`mt-4 flex flex-wrap items-center gap-1.5 text-sm ${muted}`}>
+        <span className="inline-flex items-center gap-1.5 mr-1">
+          <Languages className="w-4 h-4" aria-hidden="true" />
+          {t('player.languageLabel')}
+        </span>
+        {AVAILABLE.map((option) => (
+          <button
+            key={option.lang}
+            type="button"
+            onClick={() => switchTo(track, option.lang)}
+            aria-pressed={option.lang === lang}
+            lang={option.lang}
+            className={chip(option.lang === lang)}
+          >
+            {option.label}
+          </button>
+        ))}
+      </div>
+
+      <button
+        type="button"
+        onClick={() => setShowTranscript(!showTranscript)}
+        aria-expanded={showTranscript}
+        className={`mt-4 inline-flex items-center gap-1.5 text-sm font-semibold ${dark ? 'text-accent-300 hover:text-accent-200' : 'text-brand-700 hover:text-brand-800'}`}
+      >
+        <FileText className="w-4 h-4" />
+        {showTranscript ? t('player.hideTranscript') : t('player.transcript')}
+      </button>
+      {showTranscript && (
+        <ol lang={lang} className={`mt-3 max-h-72 overflow-y-auto space-y-2 text-sm pr-1 ${dark ? 'text-ink-200' : 'text-ink-700'}`}>
+          {transcript?.key === key &&
+            transcript.lines.map((line) => (
+              <li key={`${line.start}-${line.speaker}`}>
+                <button type="button" onClick={() => seekTo(line.start)} className="text-left">
+                  <span className={`font-semibold ${line.speaker === 'ai' ? (dark ? 'text-accent-300' : 'text-brand-700') : dark ? 'text-white' : 'text-ink-900'}`}>
+                    {line.speaker === 'ai' ? t('player.ai') : t('player.customer')}:
+                  </span>{' '}
+                  {line.text}
+                </button>
+              </li>
+            ))}
+        </ol>
+      )}
     </div>
   );
 }
@@ -164,17 +290,25 @@ function AudioPlayer({ dark }: { dark: boolean }) {
 interface BookingAudioDemoProps {
   /** `section`: full-width page section. `inline`: compact card inside a blog post. */
   variant?: 'section' | 'inline';
+  /** Which example starts selected. */
+  track?: AudioTrack;
   className?: string;
 }
 
-export default function BookingAudioDemo({ variant = 'section', className = '' }: BookingAudioDemoProps) {
-  const { t, i18n } = useTranslation('audioDemo');
-  const lang = (i18n.resolvedLanguage || i18n.language) as SupportedLanguage;
+export default function BookingAudioDemo(props: BookingAudioDemoProps) {
+  // No recordings published yet: show nothing rather than an empty player.
+  if (AVAILABLE.length === 0) return null;
+  return <AudioDemo {...props} />;
+}
 
-  const trialHref = buildLocalizedPath(lang, '/proeveperiode');
-  const schema = <JsonLd data={audioSchema(t('schema.name'), t('schema.description'))} />;
+function AudioDemo({ variant = 'section', track = 'booking', className = '' }: BookingAudioDemoProps) {
+  const { t } = useTranslation('audioDemo');
+  const pageLang = usePageLanguage();
+  const trialHref = buildLocalizedPath(pageLang, '/proeveperiode');
+  const schemaData = useAudioSchema(track);
+  const schema = schemaData ? <JsonLd data={schemaData} /> : null;
   const points = t('points', { returnObjects: true }) as string[];
-  const languageNote = t('section.languageNote');
+  const minutes = Math.round((AUDIO_EXAMPLES[track][availableLanguage(pageLang)]?.duration ?? 0) / 60);
 
   if (variant === 'inline') {
     return (
@@ -184,11 +318,12 @@ export default function BookingAudioDemo({ variant = 'section', className = '' }
         <div className="relative">
           <div className="inline-flex items-center gap-2 bg-white/5 text-accent-300 px-3.5 py-1.5 rounded-full text-xs font-semibold border border-white/10 mb-4">
             <Headphones className="w-3.5 h-3.5" />
-            {t('inline.badge')}
+            {t('inline.badge', { duration: minutes })}
           </div>
           <h2 className="text-2xl font-bold text-white mb-2">{t('inline.title')}</h2>
           <p className="text-ink-300 mb-6">{t('inline.text')}</p>
-          <AudioPlayer dark />
+          <AudioPlayer dark initialTrack={track} />
+          <p className="text-sm text-ink-400 mt-3">{t('section.note')}</p>
           <div className="flex flex-col sm:flex-row gap-3 mt-6">
             <a
               href={trialHref}
@@ -256,12 +391,12 @@ export default function BookingAudioDemo({ variant = 'section', className = '' }
         <div className="relative">
           <div className="absolute -inset-4 bg-gradient-to-br from-brand-600/30 to-accent-500/10 rounded-[2rem] blur-2xl" />
           <div className="relative">
-            <AudioPlayer dark />
-            {languageNote && <p className="text-sm text-ink-400 mt-3">{languageNote}</p>}
+            <AudioPlayer dark initialTrack={track} />
+            <p className="text-sm text-ink-400 mt-3">{t('section.note')}</p>
             <div className="grid grid-cols-3 gap-3 mt-4 text-center">
               {[
-                ['6:38', t('stats.duration')],
-                ['100%', t('stats.language')],
+                [String(minutes), t('stats.duration')],
+                [String(AVAILABLE.length), t('stats.language')],
                 ['24/7', t('stats.availability')],
               ].map(([value, label]) => (
                 <div key={label} className="bg-white/5 border border-white/10 rounded-2xl py-4 px-2">

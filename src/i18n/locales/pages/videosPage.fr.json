@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Vidéos et guides de la réceptionniste IA",
+    "description": "Guides vidéo Aibooking : agent IA, base de connaissances, widget, téléphone, prise de rendez-vous et Shopify – avec des données d'exemple.",
+    "keywords": "réceptionniste ia vidéo, standard téléphonique ia tutoriel, widget chat ia site web, prise de rendez-vous ia agenda, shopify service client ia"
+  },
+  "breadcrumb": { "home": "Accueil", "videos": "Vidéos" },
+  "hero": {
+    "badge": "Vidéos et guides",
+    "title": "Voyez comment ça marche –",
+    "highlight": "en moins d'une minute par sujet",
+    "subtitle": "De courts guides vidéo pour chaque partie d'Aibooking : de la création du compte jusqu'à l'agent qui réserve, déplace les rendez-vous et répond au suivi de commande. Toutes les données des vidéos sont des exemples."
+  },
+  "guides": {
+    "badge": "Guides pas à pas",
+    "title": "Un guide pour chaque partie du tableau de bord",
+    "subtitle": "Huit vidéos courtes, sans son, avec le texte à l'écran. Regardez-les dans l'ordre ou allez directement à celle qui vous intéresse.",
+    "play": "Lire",
+    "languageLabel": "Langue des vidéos :",
+    "stepsLabel": "Ce que montre la vidéo",
+    "items": [
+      { "title": "Démarrage", "description": "Créez un compte en moins d'une minute, suivez la checklist en quatre étapes et découvrez votre tableau de bord.", "steps": ["Inscription avec nom de l'entreprise et e-mail", "La checklist : agent, connaissances, agenda, mise en ligne", "Le tableau de bord : conversations, rendez-vous et minutes"] },
+      { "title": "Créer votre agent IA", "description": "Donnez un nom et une langue à l'agent, choisissez widget ou téléphone, générez un prompt et choisissez une voix féminine ou masculine.", "steps": ["Nom, langue et type", "Générer le prompt en un clic", "Choisir la voix et tester l'agent dans le navigateur"] },
+      { "title": "La base de connaissances", "description": "Apprenez votre activité à l'agent : importez votre site, ajoutez votre grille tarifaire en PDF ou rédigez vos propres notes.", "steps": ["Importer le site depuis une URL", "PDF et textes au même endroit", "L'agent répond avec vos tarifs et conditions"] },
+      { "title": "Widget chat et voix", "description": "Réglez couleur, message d'accueil et fonctions, copiez une ligne de code et voyez le widget répondre à vos clients sur votre site.", "steps": ["Couleur, accueil, chat, dictée et voix", "Code d'intégration compatible avec toutes les plateformes", "Le widget en ligne sur votre site"] },
+      { "title": "Agent téléphonique", "description": "Achetez un numéro local ou gardez le vôtre, choisissez quand l'agent répond et écoutez le premier appel.", "steps": ["Acheter un numéro ou garder le vôtre", "Tous les appels, hors horaires ou si occupé", "Un premier appel qui se termine par un rendez-vous"] },
+      { "title": "Rendez-vous dans l'agenda", "description": "Connectez Google Agenda, Outlook ou Cal.com et regardez l'agent réserver et déplacer des rendez-vous directement dans votre agenda.", "steps": ["Connecter l'agenda et choisir les types de rendez-vous", "Réserver, déplacer, annuler – toujours après vérification", "Une réservation et un report dans l'agenda"] },
+      { "title": "Shopify et boutique en ligne", "description": "Connectez votre boutique en lecture seule et laissez l'agent répondre aux questions produits et au suivi de commande – le client achète sur votre boutique.", "steps": ["Connecter Shopify en lecture seule", "Questions produits avec stock et livraison", "Suivi de commande et du colis"] },
+      { "title": "Conversations et statistiques", "description": "Chaque échange est enregistré avec résumé, enregistrement et transcription : vous voyez ce que l'agent a fait, et combien.", "steps": ["Toutes les conversations avec leur résultat", "Enregistrement et transcription", "Évolution semaine après semaine"] }
+    ]
+  },
+  "presentation": {
+    "title": "Tout le concept en quatre minutes"
+  },
+  "about": {
+    "title": "Pour ceux qui veulent voir avant d'essayer",
+    "paragraphs": [
+      "Aibooking est une réceptionniste IA pour les TPE et PME. Elle répond au téléphone, au chat et à la voix sur votre site, réserve et déplace les rendez-vous dans votre agenda et répond aux questions sur les produits et commandes de votre boutique Shopify – jour et nuit.",
+      "Ces vidéos montrent les étapes clés du tableau de bord telles que vous les verrez en créant votre compte. L'entreprise, les clients et les chiffres sont fictifs, mais les boutons, onglets et fonctions sont bien réels. L'agent se présente toujours comme une IA, pour que vos clients sachent à qui ils parlent.",
+      "Ensuite, vous pouvez tout essayer gratuitement pendant 7 jours, sans engagement. La plupart ont leur premier agent prêt en moins de 10 minutes."
+    ],
+    "cta": "Commencer l'essai gratuit"
+  },
+  "schema": {
+    "listName": "Guides vidéo Aibooking",
+    "description": "Guide vidéo Aibooking : {{title}}. {{description}}"
+  }
+}

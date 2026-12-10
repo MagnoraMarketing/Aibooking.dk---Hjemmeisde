@@ -46,6 +46,7 @@ The whole site, including every blog article, exists in five languages, each wri
 ## Company
 
 - [About](https://www.aibooking.dk/om-aibooking): About Aibooking.dk.
+- [Videos and guides](https://www.aibooking.dk/videoer): Short silent video guides to each part of the dashboard (getting started, creating an agent, knowledge base, chat and voice widget, phone agent, calendar booking, Shopify, conversations) and the four-minute presentation video. Sample data only.
 - [Contact](https://www.aibooking.dk/kontakt): Contact details and contact form.
 - [Terms](https://www.aibooking.dk/vilkaar): Terms of service.
 - [Privacy Policy](https://www.aibooking.dk/privatlivspolitik): Privacy policy and data handling.

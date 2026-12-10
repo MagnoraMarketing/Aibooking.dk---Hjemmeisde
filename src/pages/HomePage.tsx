@@ -8,7 +8,6 @@ import DashboardShowcase from '../components/DashboardShowcase';
 import QuoteStarter from '../components/QuoteStarter';
 import CTA from '../components/CTA';
 import BookingAudioDemo from '../components/BookingAudioDemo';
-import ProductVideo from '../components/ProductVideo';
 import Navigation from '../components/Navigation';
 import Footer from '../components/Footer';
 import RelatedGuides from '../components/RelatedGuides';
@@ -22,6 +21,7 @@ import type { SupportedLanguage } from '../i18n/config';
 import { localizedUrl } from '../utils/localePaths';
 import type { NavigatePage } from '../types/navigation';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 interface HomePageProps {
   onNavigate: (page: NavigatePage) => void;
@@ -51,7 +51,7 @@ function HomePage({ onNavigate }: HomePageProps) {
       />
       <Navigation onNavigate={onNavigate} transparent />
       <Hero />
-      <ProductVideo pagePath="/" className="border-t border-white/10" />
+      <ConceptVideo pagePath="/" className="border-t border-white/10" />
       <BookingAudioDemo className="border-t border-white/10" />
       <QuoteStarter />
       <SavingsCalculator />

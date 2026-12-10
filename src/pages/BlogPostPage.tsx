@@ -12,6 +12,7 @@ import { blogPostPath, buildLocalizedPath, localizedUrl } from '../utils/localeP
 import type { NavigatePage } from '../types/navigation';
 import JsonLd from '../components/JsonLd';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 // The FAQ component takes every site language at once.
 const toFAQItems = (post: BlogPost): FAQItem[] => {
@@ -255,6 +256,8 @@ export default function BlogPostPage({ postSlug, onNavigate }: BlogPostPageProps
               </ol>
             </section>
           )}
+
+          <ConceptVideo pagePath={`/blog/${post.slug}`} variant="compact" />
 
           <BlogCTA categorySlug={post.categorySlug} />
         </div>

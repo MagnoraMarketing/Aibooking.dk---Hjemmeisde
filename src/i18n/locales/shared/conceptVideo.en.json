@@ -1,0 +1,29 @@
+{
+  "badge": "Presentation video · 4 min",
+  "title": "See how Aibooking.dk answers, books and sells – while you work",
+  "subtitle": "Four minutes on an AI assistant for phone, chat, voice widget and online shop. Follow a plumbing firm where a customer books a site visit, moves it and gets an update on their order – without anyone picking up the phone.",
+  "play": "Play the video",
+  "languageLabel": "Video language:",
+  "note": "The company, customers and figures in the video are fictional examples. Prices are those listed on aibooking.dk. The video has no sound – all text is on screen.",
+  "cta": "Try it free for 7 days",
+  "chaptersLabel": "Chapters",
+  "chapterAt": "Jump to {{time}}: {{title}}",
+  "compactTitle": "See the concept in 4 minutes",
+  "compactSubtitle": "How an AI assistant answers phone, chat and shop enquiries, books and reschedules – shown with a fictional plumbing firm.",
+  "schema": {
+    "name": "Aibooking.dk: an AI assistant for phone, chat and online shop for small and medium-sized businesses",
+    "description": "A four-minute presentation: missed calls, one AI assistant for every channel, booking via voice widget, rescheduling via chat, online shop service, benefits, dashboard and prices."
+  },
+  "chapters": [
+    "The phone rings while you work",
+    "Aibooking.dk in 10 seconds",
+    "The same enquiries every day",
+    "One assistant for every channel",
+    "A customer books via the voice widget",
+    "Rescheduling by chat",
+    "Customer service in the online shop",
+    "The benefits for your business",
+    "Dashboard and prices",
+    "Get started"
+  ]
+}

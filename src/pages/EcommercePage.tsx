@@ -21,6 +21,7 @@ import IndustryTrialBanner from '../components/industries/IndustryTrialBanner';
 import DashboardShowcase from '../components/DashboardShowcase';
 import type { NavigatePage } from '../types/navigation';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 // Danish-worded canonical path; SEO turns it into per-language hreflang URLs.
 const PAGE_PATH = '/webshop';
@@ -77,6 +78,8 @@ function EcommercePage({ onNavigate }: EcommercePageProps) {
 
       {/* Real recorded example call (Danish only), right below the hero */}
       <BookingAudioDemo className="border-t border-white/10" />
+
+      <ConceptVideo pagePath="/webshop" className="border-t border-white/10" />
 
       <DashboardShowcase variant="ecommerce" className="py-20 md:py-28 bg-white" />
 

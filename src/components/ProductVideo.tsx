@@ -8,8 +8,8 @@ import JsonLd from './JsonLd';
 // One-minute walkthrough of the Aibooking dashboard with a fictional clinic
 // and online shop. There is one recording per site language: the dashboard,
 // the example website, the chat and the phone call are all shown in that
-// language (prices in DKK for Danish, EUR otherwise). The video has no speech,
-// only quiet music; subtitles in the page's language are switched on by
+// language (prices in DKK for Danish, EUR otherwise). The video has no sound;
+// subtitles in the page's language are switched on by
 // default, and the other languages can be picked in the player.
 
 const LANGUAGES: { lang: SupportedLanguage; label: string }[] = [

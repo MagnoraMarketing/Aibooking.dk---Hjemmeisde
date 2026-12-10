@@ -14,6 +14,7 @@ import { Target, Lightbulb, Heart, TrendingUp, Shield, Zap, Globe } from 'lucide
 import type { NavigatePage } from '../types/navigation';
 import PageLink from '../components/PageLink';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 interface AboutPageProps {
   onNavigate: (page: NavigatePage) => void;
@@ -233,6 +234,7 @@ function AboutPage({ onNavigate }: AboutPageProps) {
         </div>
       </div>
 
+      <ConceptVideo pagePath="/om-aibooking" />
       <PhoneAnsweringSEO variant="pages.about" />
       <FAQ items={aboutFAQs} />
       <WidgetCapabilitiesSEO />

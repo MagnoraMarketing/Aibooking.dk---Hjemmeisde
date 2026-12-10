@@ -20,6 +20,7 @@ import DashboardShowcase from '../components/DashboardShowcase';
 import BookingAudioDemo from '../components/BookingAudioDemo';
 import type { NavigatePage } from '../types/navigation';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 interface CraftsmanPageProps {
   onNavigate: (page: NavigatePage) => void;
@@ -60,6 +61,8 @@ function CraftsmanPage({ onNavigate }: CraftsmanPageProps) {
 
       {/* Real recorded example call (Danish only), right below the hero */}
       <BookingAudioDemo className="border-t border-white/10" />
+
+      <ConceptVideo pagePath="/haandvaerker" className="border-t border-white/10" />
 
       <DashboardShowcase variant="craftsman" className="py-20 md:py-28 bg-white" />
 

@@ -11,6 +11,7 @@ import { blogPostPath, buildLocalizedPath, localizedUrl } from '../utils/localeP
 import type { NavigatePage } from '../types/navigation';
 import JsonLd from '../components/JsonLd';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 interface BlogCategoryPageProps {
   categorySlug: string;
@@ -160,6 +161,7 @@ export default function BlogCategoryPage({ categorySlug, onNavigate }: BlogCateg
         </div>
       </div>
 
+      <ConceptVideo pagePath={`/blog/category/${categorySlug}`} />
       <PhoneAnsweringSEO variant={`blogCategory.${categorySlug}`} />
       <Footer onNavigate={onNavigate} />
     </div>

@@ -33,6 +33,7 @@ import pageHeroEs from '../locales/shared/pageHero.es.json';
 import audioDemoEs from '../locales/shared/audioDemo.es.json';
 import priceEstimateEs from '../locales/shared/priceEstimate.es.json';
 import productVideoEs from '../locales/shared/productVideo.es.json';
+import conceptVideoEs from '../locales/shared/conceptVideo.es.json';
 
 export default {
   common: commonEs,
@@ -68,4 +69,5 @@ export default {
   audioDemo: audioDemoEs,
   priceEstimate: priceEstimateEs,
   productVideo: productVideoEs,
+  conceptVideo: conceptVideoEs,
 };

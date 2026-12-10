@@ -20,6 +20,7 @@ import IndustryTrialBanner from '../components/industries/IndustryTrialBanner';
 import DashboardShowcase from '../components/DashboardShowcase';
 import type { NavigatePage } from '../types/navigation';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 interface HealthcarePageProps {
   onNavigate: (page: NavigatePage) => void;
@@ -60,6 +61,8 @@ function HealthcarePage({ onNavigate }: HealthcarePageProps) {
 
       {/* Real recorded example call (Danish only), right below the hero */}
       <BookingAudioDemo className="border-t border-white/10" />
+
+      <ConceptVideo pagePath="/klinik" className="border-t border-white/10" />
 
       <DashboardShowcase variant="healthcare" className="py-20 md:py-28 bg-white" />
 

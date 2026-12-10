@@ -15,6 +15,7 @@ import type { SupportedLanguage } from '../i18n/config';
 import { buildLocalizedPath, localizedUrl } from '../utils/localePaths';
 import type { NavigatePage } from '../types/navigation';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 interface DemoPageProps {
   onNavigate: (page: NavigatePage) => void;
@@ -93,6 +94,7 @@ function DemoPage({ onNavigate }: DemoPageProps) {
       {/* One-minute walkthrough of the dashboard, then a real recorded call */}
       <ProductVideo pagePath="/demo" className="border-t border-white/10" />
       <BookingAudioDemo className="border-t border-white/10" />
+      <ConceptVideo pagePath="/demo" tone="light" />
 
       <section className="py-20 md:py-28 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

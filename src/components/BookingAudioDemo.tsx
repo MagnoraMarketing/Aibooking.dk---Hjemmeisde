@@ -295,7 +295,13 @@ interface BookingAudioDemoProps {
   className?: string;
 }
 
-export default function BookingAudioDemo({ variant = 'section', track = 'booking', className = '' }: BookingAudioDemoProps) {
+export default function BookingAudioDemo(props: BookingAudioDemoProps) {
+  // No recordings published yet: show nothing rather than an empty player.
+  if (AVAILABLE.length === 0) return null;
+  return <AudioDemo {...props} />;
+}
+
+function AudioDemo({ variant = 'section', track = 'booking', className = '' }: BookingAudioDemoProps) {
   const { t } = useTranslation('audioDemo');
   const pageLang = usePageLanguage();
   const trialHref = buildLocalizedPath(pageLang, '/proeveperiode');

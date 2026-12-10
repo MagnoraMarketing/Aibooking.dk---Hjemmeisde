@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Videos und Anleitungen zur KI-Rezeption",
+    "description": "Kurze Videoanleitungen zu Aibooking: KI-Agent, Wissensdatenbank, Widget, Telefon, Kalenderbuchung und Shopify – dazu Hörbeispiele.",
+    "keywords": "ki telefonassistent video, ki rezeption anleitung, ki chat widget einrichten, ki anrufbeantworter einrichten, online terminbuchung ki, shopify ki kundenservice"
+  },
+  "breadcrumb": { "home": "Startseite", "videos": "Videos" },
+  "hero": {
+    "badge": "Videos & Anleitungen",
+    "title": "So funktioniert es –",
+    "highlight": "in unter einer Minute pro Thema",
+    "subtitle": "Kurze Videoanleitungen zu jedem Bereich von Aibooking: von der Kontoanlage bis dahin, dass der Agent Termine bucht, verschiebt und Fragen zum Bestellstatus beantwortet. Alle Daten in den Videos sind Beispieldaten."
+  },
+  "guides": {
+    "badge": "Schritt-für-Schritt-Anleitungen",
+    "title": "Eine Anleitung für jeden Bereich im Dashboard",
+    "subtitle": "Acht kurze Videos mit Text im Bild und ohne Ton. Der Reihe nach ansehen oder direkt zum passenden Thema springen.",
+    "play": "Abspielen",
+    "languageLabel": "Sprache der Videos:",
+    "stepsLabel": "Das zeigt das Video",
+    "items": [
+      { "title": "Erste Schritte", "description": "Konto in unter einer Minute anlegen, die Checkliste mit vier Schritten abarbeiten und das Dashboard kennenlernen.", "steps": ["Registrierung mit Firmenname und E-Mail", "Die Checkliste: Agent, Wissen, Kalender, live gehen", "Das Dashboard: Gespräche, Termine und Minuten"] },
+      { "title": "KI-Agent erstellen", "description": "Name und Sprache festlegen, Widget oder Telefon wählen, Prompt generieren und eine Frauen- oder Männerstimme auswählen.", "steps": ["Name, Sprache und Typ", "Prompt mit einem Klick generieren", "Stimme wählen und den Agenten im Browser testen"] },
+      { "title": "Die Wissensdatenbank", "description": "Bringen Sie dem Agenten Ihr Geschäft bei: Website einlesen, Preisliste als PDF hochladen oder eigene Notizen schreiben.", "steps": ["Website über eine URL einlesen", "PDF und Text an einem Ort", "Der Agent nennt Ihre Preise und Bedingungen"] },
+      { "title": "Chat- und Sprach-Widget", "description": "Farbe, Begrüßung und Funktionen einstellen, eine Zeile Code kopieren und sehen, wie das Widget Kunden auf Ihrer Website antwortet.", "steps": ["Farbe, Begrüßung, Chat, Diktat und Sprache", "Einbettungscode für jede Plattform", "Das Widget live auf der Website"] },
+      { "title": "Telefon-Agent", "description": "Ortsnummer kaufen oder eigene Nummer nutzen, festlegen, wann der Agent antwortet, und den ersten Anruf mithören.", "steps": ["Nummer kaufen oder eigene nutzen", "Alle Anrufe, nach Feierabend oder bei besetzt", "Ein erster Anruf mit Terminbuchung"] },
+      { "title": "Termine im Kalender", "description": "Google Kalender, Outlook oder Cal.com verbinden und zusehen, wie der Agent Termine direkt im Kalender bucht und verschiebt.", "steps": ["Kalender verbinden und Terminarten wählen", "Buchen, verschieben, stornieren – immer nach Prüfung", "Buchung und Umbuchung im Kalender"] },
+      { "title": "Shopify und Onlineshop", "description": "Shop mit Lesezugriff verbinden und den Agenten Produkt- und Bestellfragen beantworten lassen – gekauft wird weiterhin im Shop.", "steps": ["Shopify mit Lesezugriff verbinden", "Produktfragen mit Bestand und Lieferung", "Bestellstatus und Sendungsverfolgung"] },
+      { "title": "Gespräche und Auswertung", "description": "Jedes Gespräch wird mit Zusammenfassung, Aufnahme und Transkript gespeichert – Sie sehen, was der Agent erledigt hat und wie viel.", "steps": ["Alle Gespräche mit Ergebnis", "Aufnahme und Transkript", "Entwicklung Woche für Woche"] }
+    ]
+  },
+  "presentation": {
+    "title": "Das ganze Konzept in vier Minuten"
+  },
+  "about": {
+    "title": "Für alle, die es erst sehen und dann testen wollen",
+    "paragraphs": [
+      "Aibooking ist eine KI-Rezeption für kleine und mittlere Betriebe. Sie nimmt Anrufe an, antwortet im Chat und per Sprache auf Ihrer Website, bucht und verschiebt Termine in Ihrem Kalender und beantwortet Fragen zu Produkten und Bestellungen aus Ihrem Shopify-Shop – rund um die Uhr.",
+      "Die Videos zeigen die wichtigsten Schritte im Dashboard so, wie Sie sie nach der Registrierung sehen. Firma, Kunden und Zahlen sind erfunden, Schaltflächen, Reiter und Funktionen sind echt. Der Agent stellt sich immer als KI vor, damit Ihre Kunden wissen, mit wem sie sprechen.",
+      "Danach können Sie alles 7 Tage kostenlos und ohne Vertragsbindung testen. Die meisten haben ihren ersten Agenten in unter 10 Minuten eingerichtet."
+    ],
+    "cta": "Kostenlos testen"
+  },
+  "schema": {
+    "listName": "Aibooking Videoanleitungen",
+    "description": "Aibooking Videoanleitung: {{title}}. {{description}}"
+  }
+}

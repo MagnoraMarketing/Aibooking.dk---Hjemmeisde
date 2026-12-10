@@ -1,39 +1,48 @@
 {
   "points": [
-    "Naturligt, flydende dansk — ingen robotstemme",
-    "Forstår kundens behov og stiller de rigtige opfølgende spørgsmål",
-    "Finder en ledig tid og booker direkte i kalenderen"
+    "Præsenterer sig som AI og taler naturligt, flydende dansk",
+    "Booker, flytter og finder aftaler direkte i kalenderen",
+    "Svarer på produktspørgsmål og ordrestatus fra din Shopify-butik"
   ],
+  "tracks": {
+    "booking": { "label": "Booking & ombooking", "title": "Booking og ombooking – VVS-firma" },
+    "webshop": { "label": "Webshop & ordrestatus", "title": "Produktspørgsmål og ordrestatus – Shopify" }
+  },
   "player": {
-    "title": "Eksempel med booking – Håndværker / klinik",
-    "play": "Afspil optagelsen",
-    "pause": "Pause optagelsen",
-    "seek": "Spol i optagelsen",
-    "of": "{{current}} af {{total}}"
+    "play": "Afspil lydeksemplet",
+    "pause": "Sæt lydeksemplet på pause",
+    "seek": "Spol i lydeksemplet",
+    "of": "{{current}} af {{total}}",
+    "languageLabel": "Sprog:",
+    "chapters": "Kapitler",
+    "transcript": "Vis udskrift",
+    "hideTranscript": "Skjul udskrift",
+    "ai": "AI-assistent",
+    "customer": "Kunde"
   },
   "inline": {
-    "badge": "Lydeksempel · 6:38 min",
-    "title": "Hør AI’en booke en tid — på dansk",
-    "text": "Et rigtigt eksempel på et opkald, hvor vores AI-telefonassistent tager imod en kunde og booker en tid i kalenderen. Tryk play, og hør selv kvaliteten.",
+    "badge": "Lydeksempel · {{duration}} min",
+    "title": "Hør AI’en booke, flytte en tid og svare om en ordre",
+    "text": "Et eksempel på to opkald til et VVS-firma og en webshop: AI’en booker en tekniker, flytter besøget og svarer på produktspørgsmål og ordrestatus. Tryk play, og hør selv.",
     "cta": "Prøv det gratis i 7 dage",
     "call": "Ring til demo: {{phone}}"
   },
   "section": {
-    "badge": "Lyt til et rigtigt opkald",
-    "title": "Hør vores AI tage opkaldet og booke en tid",
-    "text": "Det er nemt at love en god AI-stemme — det er bedre at høre den. Her er et eksempel på et opkald, hvor en kunde ringer ind, og AI’en klarer hele samtalen og bookingen. Tryk play, og hør kvaliteten.",
-    "languageNote": "",
+    "badge": "Lyt til et eksempel",
+    "title": "Hør AI’en booke, ombooke og svare på ordrestatus",
+    "text": "Det er nemt at love en god AI-stemme – det er bedre at høre den. Vælg et eksempel: et VVS-firma, hvor kunden booker og senere flytter et besøg, eller en webshop, hvor kunden spørger til et produkt og sin ordre.",
+    "note": "Eksemplerne er lavet med AI-stemmer og opdigtede kunder. E-mailadressen i samtalen er vores egen.",
     "cta": "Prøv gratis i 7 dage",
     "call": "Ring selv: {{phone}}"
   },
   "stats": {
-    "duration": "min. samtale",
-    "language": "dansk tale",
+    "duration": "min. eksempel",
+    "language": "sprog",
     "availability": "klar til opkald"
   },
-  "heroLink": "Hør et rigtigt opkald med vores AI",
+  "heroLink": "Hør et eksempel på en samtale med vores AI",
   "schema": {
-    "name": "Eksempel på en booking med AI-telefonassistent på dansk",
-    "description": "Lydoptagelse af et rigtigt eksempel, hvor Aibooking.dk’s AI-telefonassistent tager imod et opkald og booker en tid for kunden på dansk."
+    "booking": { "name": "Lydeksempel: AI-receptionist booker og flytter et besøg", "description": "Eksempel på to opkald til et VVS-firma, hvor Aibooking.dk’s AI-receptionist præsenterer sig som AI, booker en tekniker og senere flytter besøget." },
+    "webshop": { "name": "Lydeksempel: AI svarer på produktspørgsmål og ordrestatus", "description": "Eksempel på to opkald til en webshop, hvor Aibooking.dk’s AI-assistent svarer på et produktspørgsmål og slår ordrestatus op i Shopify." }
   }
 }

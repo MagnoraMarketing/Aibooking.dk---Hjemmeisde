@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Vídeos y guías de la recepcionista con IA",
+    "description": "Guías en vídeo de Aibooking: crea un agente de IA, base de conocimiento, widget, teléfono, citas en el calendario y Shopify, con ejemplos de audio.",
+    "keywords": "recepcionista ia video, guía recepcionista virtual, widget chat ia tutorial, contestador ia configurar, reservas ia calendario, shopify atención al cliente ia"
+  },
+  "breadcrumb": { "home": "Inicio", "videos": "Vídeos" },
+  "hero": {
+    "badge": "Vídeos y guías",
+    "title": "Mira cómo funciona,",
+    "highlight": "en menos de un minuto por tema",
+    "subtitle": "Guías breves en vídeo para cada parte de Aibooking: desde que creas la cuenta hasta que el agente reserva citas, las cambia y responde sobre el estado de los pedidos. Todos los datos de los vídeos son de ejemplo."
+  },
+  "guides": {
+    "badge": "Guías paso a paso",
+    "title": "Una guía para cada parte del panel",
+    "subtitle": "Ocho vídeos cortos con texto en pantalla y sin sonido. Míralos en orden o ve directamente al que necesitas.",
+    "play": "Reproducir",
+    "languageLabel": "Idioma de los vídeos:",
+    "stepsLabel": "Qué muestra el vídeo",
+    "items": [
+      { "title": "Primeros pasos", "description": "Crea una cuenta en menos de un minuto, sigue la lista de cuatro pasos y conoce tu panel.", "steps": ["Registro con nombre de empresa y email", "La lista: agente, conocimiento, calendario y publicar", "El panel: conversaciones, citas y minutos"] },
+      { "title": "Crea tu agente de IA", "description": "Ponle nombre e idioma, elige widget o teléfono, genera un prompt y elige voz femenina o masculina.", "steps": ["Nombre, idioma y tipo", "Genera el prompt con un clic", "Elige la voz y prueba el agente en el navegador"] },
+      { "title": "La base de conocimiento", "description": "Enseña tu negocio al agente: importa tu web, sube tus tarifas en PDF o escribe tus propias notas.", "steps": ["Importa tu web desde una URL", "PDF y textos en un solo lugar", "El agente responde con tus precios y condiciones"] },
+      { "title": "Widget de chat y voz", "description": "Ajusta color, saludo y funciones, copia una línea de código y mira cómo el widget atiende a tus clientes en la web.", "steps": ["Color, saludo, chat, dictado y voz", "Código que funciona en cualquier plataforma", "El widget funcionando en tu web"] },
+      { "title": "Agente telefónico", "description": "Compra un número local o usa el tuyo, decide cuándo atiende el agente y escucha la primera llamada.", "steps": ["Compra un número o usa el tuyo", "Todas las llamadas, fuera de horario o si comunicas", "Una primera llamada que acaba en cita"] },
+      { "title": "Citas en tu calendario", "description": "Conecta Google Calendar, Outlook o Cal.com y mira cómo el agente reserva y cambia citas directamente en tu calendario.", "steps": ["Conecta el calendario y elige tipos de cita", "Reserva, cambia y cancela, siempre tras verificar", "Una reserva y un cambio en el calendario"] },
+      { "title": "Shopify y tienda online", "description": "Conecta tu tienda con acceso de solo lectura y deja que el agente responda sobre productos y pedidos; el cliente compra en tu tienda.", "steps": ["Conecta Shopify en modo solo lectura", "Dudas de productos con stock y envío", "Estado del pedido y seguimiento"] },
+      { "title": "Conversaciones y datos", "description": "Cada conversación se guarda con resumen, grabación y transcripción, para que veas qué ha hecho el agente y cuánto.", "steps": ["Todas las conversaciones con su resultado", "Grabación y transcripción", "Evolución semana a semana"] }
+    ]
+  },
+  "presentation": {
+    "title": "Todo el concepto en cuatro minutos"
+  },
+  "about": {
+    "title": "Para quien quiere verlo antes de probarlo",
+    "paragraphs": [
+      "Aibooking es una recepcionista con IA para pymes y autónomos. Atiende el teléfono, el chat y la voz en tu web, reserva y cambia citas en tu calendario y responde sobre productos y pedidos de tu tienda Shopify, las 24 horas.",
+      "Estos vídeos muestran los pasos clave del panel tal como los verás al abrir tu cuenta. La empresa, los clientes y las cifras son inventados, pero los botones, pestañas y funciones son los reales. El agente siempre se presenta como una IA, para que tus clientes sepan con quién hablan.",
+      "Cuando los hayas visto, puedes probarlo todo gratis 7 días sin permanencia. La mayoría tiene su primer agente listo en menos de 10 minutos."
+    ],
+    "cta": "Empezar prueba gratis"
+  },
+  "schema": {
+    "listName": "Guías en vídeo de Aibooking",
+    "description": "Guía en vídeo de Aibooking: {{title}}. {{description}}"
+  }
+}

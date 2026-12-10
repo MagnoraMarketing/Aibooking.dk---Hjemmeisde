@@ -77,7 +77,7 @@ function EcommercePage({ onNavigate }: EcommercePageProps) {
       <PageHero badge={t('hero.badge')} title={t('hero.title')} subtitle={t('hero.subtitle')} secondaryCta={{ label: t('voiceWidget.cta'), href: '/widget' }} />
 
       {/* Real recorded example call (Danish only), right below the hero */}
-      <BookingAudioDemo className="border-t border-white/10" />
+      <BookingAudioDemo track="webshop" className="border-t border-white/10" />
 
       <ConceptVideo pagePath="/webshop" className="border-t border-white/10" />
 

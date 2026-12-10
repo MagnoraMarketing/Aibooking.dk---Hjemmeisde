@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Videoer og guides til AI-receptionisten",
+    "description": "Se korte videoguides til Aibooking.dk: opret en AI-agent, vidensbase, widget, telefon, booking i kalenderen og Shopify – og hør lydeksempler.",
+    "keywords": "aibooking video, ai receptionist guide, ai widget guide, ai telefonsvarer opsætning, ai booking kalender, shopify ai kundeservice"
+  },
+  "breadcrumb": { "home": "Forside", "videos": "Videoer" },
+  "hero": {
+    "badge": "Videoer & guides",
+    "title": "Se hvordan det virker –",
+    "highlight": "på under et minut pr. emne",
+    "subtitle": "Korte videoguides til hvert område i Aibooking.dk: fra du opretter kontoen, til agenten booker tider, flytter aftaler og svarer på ordrestatus. Alle data i videoerne er eksempler."
+  },
+  "guides": {
+    "badge": "Trin-for-trin-guides",
+    "title": "Guides til hvert område i panelet",
+    "subtitle": "Otte korte videoer uden lyd, med tekst på skærmen. Se dem i rækkefølge, eller hop direkte til det, du skal i gang med.",
+    "play": "Afspil",
+    "languageLabel": "Sprog i videoerne:",
+    "stepsLabel": "Det viser videoen",
+    "items": [
+      { "title": "Kom i gang", "description": "Opret en konto på under et minut, følg tjeklisten med fire trin, og lær dit dashboard at kende.", "steps": ["Opret konto med firmanavn og e-mail", "Tjeklisten: agent, viden, kalender og gå live", "Dashboardet med samtaler, bookinger og minutter"] },
+      { "title": "Opret din AI-agent", "description": "Giv agenten et navn og et sprog, vælg widget eller telefon, generér en prompt og vælg kvinde- eller mandestemme.", "steps": ["Navn, sprog og type", "Generér prompt med ét klik", "Vælg stemme og test agenten i browseren"] },
+      { "title": "Vidensbasen", "description": "Lær agenten din forretning: hent indhold fra din hjemmeside, upload en PDF-prisliste, eller skriv egne noter.", "steps": ["Hent hjemmesiden fra en URL", "PDF og tekst samlet ét sted", "Agenten svarer med dine priser og vilkår"] },
+      { "title": "Chat- og stemme-widget", "description": "Tilpas farve, velkomst og funktioner, kopiér én linje kode, og se widgetten svare kunderne på din hjemmeside.", "steps": ["Farve, velkomstbesked, chat, diktering og stemme", "Indlejringskode til alle platforme", "Widgetten live på hjemmesiden"] },
+      { "title": "Telefonagent", "description": "Køb et lokalt nummer eller brug dit eget, vælg hvornår agenten skal svare, og hør det første opkald.", "steps": ["Køb nummer eller brug dit eget", "Alle opkald, efter lukketid eller ved optaget", "Første opkald med booking"] },
+      { "title": "Booking i kalenderen", "description": "Forbind Google Kalender, Outlook eller Cal.com, og se agenten booke og flytte aftaler direkte i kalenderen.", "steps": ["Forbind kalender og vælg aftaletyper", "Book, flyt og aflys – altid efter bekræftelse", "Booking og ombooking i kalenderen"] },
+      { "title": "Shopify & webshop", "description": "Forbind butikken med læseadgang, og lad agenten svare på produktspørgsmål og ordrestatus – kunden køber selv i shoppen.", "steps": ["Forbind Shopify med læseadgang", "Produktspørgsmål med lager og levering", "Ordrestatus og sporing"] },
+      { "title": "Samtaler & overblik", "description": "Hver samtale gemmes med resumé, optagelse og udskrift, så du kan se hvad agenten har lavet – og hvor meget.", "steps": ["Liste over alle samtaler med resultat", "Optagelse og udskrift", "Udvikling uge for uge"] }
+    ]
+  },
+  "presentation": {
+    "title": "Hele konceptet på fire minutter"
+  },
+  "about": {
+    "title": "Til dig, der vil se det, før du prøver det",
+    "paragraphs": [
+      "Aibooking.dk er en dansk AI-receptionist til små og mellemstore virksomheder. Den svarer i telefonen, i chatten og med stemme på hjemmesiden, booker og flytter tider i din kalender og svarer på spørgsmål om produkter og ordrer fra din Shopify-butik – døgnet rundt.",
+      "Videoerne her viser de vigtigste trin i panelet, sådan som du møder dem, når du selv opretter en konto. Firmaet, kunderne og tallene er opdigtede eksempler, men knapperne, fanerne og funktionerne er de samme som i systemet. Agenten præsenterer sig altid som en AI, så kunderne ved, hvem de taler med.",
+      "Når du har set videoerne, kan du prøve det hele gratis i 7 dage uden binding. De fleste har deres første agent klar på under 10 minutter."
+    ],
+    "cta": "Start gratis prøve"
+  },
+  "schema": {
+    "listName": "Aibooking.dk videoguides",
+    "description": "Videoguide til Aibooking.dk: {{title}}. {{description}}"
+  }
+}

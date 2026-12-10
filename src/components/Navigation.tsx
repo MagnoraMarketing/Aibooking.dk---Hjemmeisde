@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
-import { Phone, Plug, Building2, ChevronDown, Stethoscope, Wrench, Briefcase, ShoppingCart, ShoppingBag, Scissors, UtensilsCrossed, MessageSquare, Users, Globe, Menu, X, LogIn, Home, Newspaper } from 'lucide-react';
+import { Phone, Plug, Building2, ChevronDown, Stethoscope, Wrench, Briefcase, ShoppingCart, ShoppingBag, Scissors, UtensilsCrossed, MessageSquare, Users, Globe, Menu, X, LogIn, Home, Newspaper, Clapperboard } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { splitLocalizedPath, currentPageIn } from '../utils/localePaths';
 import { SupportedLanguage } from '../i18n/config';
@@ -123,10 +123,11 @@ function Navigation({ onNavigate, transparent = false }: NavigationProps) {
             </PageLink>
 
             {/* Desktop menu */}
-            <div className="hidden xl:flex items-center gap-x-4 2xl:gap-x-5">
+            <div className="hidden xl:flex items-center gap-x-3 2xl:gap-x-5">
+              {/* Below 2xl the logo is the home link, to leave room for the menu. */}
               <PageLink page="home"
                 onClick={() => onNavigate('home')}
-                className={navLinkClass}
+                className={`hidden 2xl:inline ${navLinkClass}`}
               >
                 {t('nav.home')}
               </PageLink>
@@ -196,15 +197,22 @@ function Navigation({ onNavigate, transparent = false }: NavigationProps) {
                 onClick={() => onNavigate('integrations')}
                 className={navLinkClassFlex}
               >
-                <Plug className="w-4 h-4" />
+                <Plug className="w-4 h-4 hidden 2xl:block" />
                 <span>{t('nav.integrations')}</span>
               </PageLink>
               <PageLink page="blog"
                 onClick={() => onNavigate('blog')}
                 className={navLinkClassFlex}
               >
-                <Newspaper className="w-4 h-4" />
+                <Newspaper className="w-4 h-4 hidden 2xl:block" />
                 <span>{t('nav.blog')}</span>
+              </PageLink>
+              <PageLink page="videos"
+                onClick={() => onNavigate('videos')}
+                className={navLinkClassFlex}
+              >
+                <Clapperboard className="w-4 h-4 hidden 2xl:block" />
+                <span>{t('nav.videos')}</span>
               </PageLink>
               <div className="relative" ref={contactDropdownRef}>
                 <button
@@ -442,6 +450,13 @@ function Navigation({ onNavigate, transparent = false }: NavigationProps) {
           >
             <Newspaper className="w-4 h-4" />
             {t('nav.blog')}
+          </PageLink>
+          <PageLink page="videos"
+            onClick={() => handleMobileNavigate('videos')}
+            className="w-full flex items-center gap-2 px-4 py-3.5 rounded-xl text-ink-700 hover:bg-ink-50 hover:text-brand-600 transition-all font-medium text-[15px] text-left"
+          >
+            <Clapperboard className="w-4 h-4" />
+            {t('nav.videos')}
           </PageLink>
 
           {/* Contact accordion */}

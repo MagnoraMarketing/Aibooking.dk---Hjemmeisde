@@ -24,6 +24,7 @@ import salonPageDa from '../locales/pages/salonPage.da.json';
 import shopifyPageDa from '../locales/pages/shopifyPage.da.json';
 import restaurantPageDa from '../locales/pages/restaurantPage.da.json';
 import aiReceptionistPageDa from '../locales/pages/aiReceptionistPage.da.json';
+import videosPageDa from '../locales/pages/videosPage.da.json';
 import clinicDashboardDa from '../locales/shared/clinicDashboard.da.json';
 import agencyDashboardDa from '../locales/shared/agencyDashboard.da.json';
 import widgetCapabilitiesSEODa from '../locales/shared/widgetCapabilitiesSEO.da.json';
@@ -60,6 +61,7 @@ export default {
   shopifyPage: shopifyPageDa,
   restaurantPage: restaurantPageDa,
   aiReceptionistPage: aiReceptionistPageDa,
+  videosPage: videosPageDa,
   clinicDashboard: clinicDashboardDa,
   agencyDashboard: agencyDashboardDa,
   widgetCapabilitiesSEO: widgetCapabilitiesSEODa,

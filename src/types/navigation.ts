@@ -27,4 +27,5 @@ export type NavigatePage =
   | 'salon'
   | 'shopify'
   | 'restaurant'
-  | 'quote';
+  | 'quote'
+  | 'videos';

@@ -1,0 +1,176 @@
+{
+ "duration": 89.95,
+ "chapters": [
+  {
+   "title": "Booking",
+   "start": 0.0
+  },
+  {
+   "title": "Ombooking",
+   "start": 49.25
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "ai",
+   "text": "Nordvest VVS & Byg, du taler med vores AI-assistent. Hvad kan jeg hjælpe med?",
+   "start": 0.0
+  },
+  {
+   "speaker": "c",
+   "text": "Hej. Vores varmepumpe larmer, og der kommer ikke rigtig varme ud. Kan I sende en tekniker?",
+   "start": 7.75
+  },
+  {
+   "speaker": "ai",
+   "text": "Det kan vi godt. Er det en luft til vand-varmepumpe, og hvor bor du?",
+   "start": 11.94
+  },
+  {
+   "speaker": "c",
+   "text": "Ja, luft til vand. Vi bor i Viby J.",
+   "start": 16.96
+  },
+  {
+   "speaker": "ai",
+   "text": "Tak. Et servicebesøg tager cirka en time. Jeg har tirsdag kl. 10 eller onsdag kl. 8. Hvad passer bedst?",
+   "start": 19.62
+  },
+  {
+   "speaker": "c",
+   "text": "Tirsdag kl. 10 er fint.",
+   "start": 26.9
+  },
+  {
+   "speaker": "ai",
+   "text": "Godt. Må jeg få dit navn, din adresse og din e-mail?",
+   "start": 28.64
+  },
+  {
+   "speaker": "c",
+   "text": "Lars Holm, Bøgevej 12 i Viby J. E-mailen er mail@aibooking.dk.",
+   "start": 32.58
+  },
+  {
+   "speaker": "ai",
+   "text": "Tak. Det var mail@aibooking.dk, ikke? Så er du booket tirsdag kl. 10 på Bøgevej 12, og bekræftelsen er sendt til din e-mail.",
+   "start": 37.86
+  },
+  {
+   "speaker": "c",
+   "text": "Perfekt, tak.",
+   "start": 47.0
+  },
+  {
+   "speaker": "ai",
+   "text": "Nordvest VVS & Byg, du taler med vores AI-assistent. Hvad kan jeg hjælpe med?",
+   "start": 49.25
+  },
+  {
+   "speaker": "c",
+   "text": "Hej, det er Lars Holm. Jeg har en tid tirsdag kl. 10, men jeg kan desværre ikke alligevel.",
+   "start": 57.0
+  },
+  {
+   "speaker": "ai",
+   "text": "Det klarer vi. Hvilken e-mail er tiden booket med?",
+   "start": 60.98
+  },
+  {
+   "speaker": "c",
+   "text": "mail@aibooking.dk.",
+   "start": 64.84
+  },
+  {
+   "speaker": "ai",
+   "text": "Tak, jeg har fundet den: servicebesøg tirsdag kl. 10 på Bøgevej 12. Jeg kan tilbyde torsdag kl. 10 eller torsdag kl. 13.",
+   "start": 67.67
+  },
+  {
+   "speaker": "c",
+   "text": "Torsdag kl. 13.",
+   "start": 77.61
+  },
+  {
+   "speaker": "ai",
+   "text": "Så er tiden flyttet til torsdag kl. 13, og du får en ny bekræftelse på mail. Er der andet, jeg kan hjælpe med?",
+   "start": 78.92
+  },
+  {
+   "speaker": "c",
+   "text": "Nej, det var det. Tak for hjælpen.",
+   "start": 85.73
+  },
+  {
+   "speaker": "ai",
+   "text": "Selv tak, Lars. Hav en god dag.",
+   "start": 87.48
+  }
+ ],
+ "peaks": [
+  0.059,
+  0.049,
+  0.047,
+  0.048,
+  0.041,
+  0.062,
+  0.104,
+  0.086,
+  0.048,
+  0.058,
+  0.052,
+  0.046,
+  0.08,
+  0.073,
+  0.038,
+  0.034,
+  0.045,
+  0.033,
+  0.029,
+  0.094,
+  0.032,
+  0.061,
+  0.042,
+  0.094,
+  0.097,
+  0.084,
+  0.071,
+  0.054,
+  0.028,
+  0.035,
+  0.033,
+  0.044,
+  0.033,
+  0.066,
+  0.0,
+  0.057,
+  0.051,
+  0.044,
+  0.05,
+  0.037,
+  0.058,
+  0.084,
+  0.088,
+  0.042,
+  0.045,
+  0.039,
+  0.085,
+  0.074,
+  0.049,
+  0.045,
+  0.042,
+  0.053,
+  0.046,
+  0.043,
+  0.047,
+  0.075,
+  0.056,
+  0.05,
+  0.073,
+  0.046,
+  0.038,
+  0.092,
+  0.037,
+  0.033
+ ]
+}

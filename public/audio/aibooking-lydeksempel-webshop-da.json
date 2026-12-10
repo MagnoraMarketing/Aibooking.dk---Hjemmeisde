@@ -1,0 +1,146 @@
+{
+ "duration": 67.22,
+ "chapters": [
+  {
+   "title": "Spørgsmål om et produkt",
+   "start": 0.0
+  },
+  {
+   "title": "Ordrestatus",
+   "start": 37.53
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "ai",
+   "text": "Nordvest VVS & Byg, du taler med vores AI-assistent. Hvad kan jeg hjælpe med?",
+   "start": 0.0
+  },
+  {
+   "speaker": "c",
+   "text": "Hej. Jeg leder efter en trådløs rumtermostat i hvid. Har I den på lager?",
+   "start": 7.75
+  },
+  {
+   "speaker": "ai",
+   "text": "Jeg slår det op i webshoppen. Den trådløse rumtermostat findes i hvid og sort, og den hvide er på lager. Den koster 449 kr.",
+   "start": 12.18
+  },
+  {
+   "speaker": "c",
+   "text": "Fint. Hvor hurtigt kan I sende den?",
+   "start": 23.07
+  },
+  {
+   "speaker": "ai",
+   "text": "Ifølge vores fragtbetingelser sender vi bestillinger fra hverdage inden kl. 14 samme dag, og levering tager 1–2 hverdage. Du bestiller den direkte i webshoppen.",
+   "start": 24.77
+  },
+  {
+   "speaker": "c",
+   "text": "Super, så bestiller jeg den nu.",
+   "start": 34.74
+  },
+  {
+   "speaker": "ai",
+   "text": "Nordvest VVS & Byg, du taler med vores AI-assistent. Hvad kan jeg hjælpe med?",
+   "start": 37.53
+  },
+  {
+   "speaker": "c",
+   "text": "Hej. Jeg bestilte en rumtermostat i jeres webshop i går. Ved du, hvornår den kommer?",
+   "start": 45.28
+  },
+  {
+   "speaker": "ai",
+   "text": "Det tjekker jeg gerne. Hvad er dit ordrenummer?",
+   "start": 49.24
+  },
+  {
+   "speaker": "c",
+   "text": "Det er 10482.",
+   "start": 51.5
+  },
+  {
+   "speaker": "ai",
+   "text": "Tak. Ordre 10482 er sendt med GLS og ventes leveret i morgen. Sporingslinket står i forsendelsesmailen fra webshoppen.",
+   "start": 53.32
+  },
+  {
+   "speaker": "c",
+   "text": "Perfekt. Tak for hjælpen.",
+   "start": 63.54
+  },
+  {
+   "speaker": "ai",
+   "text": "Selv tak. Hav en god dag.",
+   "start": 65.1
+  }
+ ],
+ "peaks": [
+  0.061,
+  0.042,
+  0.061,
+  0.039,
+  0.052,
+  0.025,
+  0.054,
+  0.052,
+  0.089,
+  0.108,
+  0.096,
+  0.053,
+  0.049,
+  0.02,
+  0.06,
+  0.035,
+  0.028,
+  0.047,
+  0.022,
+  0.04,
+  0.057,
+  0.028,
+  0.099,
+  0.059,
+  0.051,
+  0.037,
+  0.054,
+  0.052,
+  0.051,
+  0.048,
+  0.028,
+  0.048,
+  0.024,
+  0.092,
+  0.063,
+  0.045,
+  0.047,
+  0.06,
+  0.037,
+  0.051,
+  0.044,
+  0.017,
+  0.054,
+  0.074,
+  0.108,
+  0.094,
+  0.071,
+  0.063,
+  0.042,
+  0.108,
+  0.057,
+  0.001,
+  0.065,
+  0.046,
+  0.039,
+  0.039,
+  0.047,
+  0.041,
+  0.036,
+  0.043,
+  0.058,
+  0.065,
+  0.034,
+  0.025
+ ]
+}

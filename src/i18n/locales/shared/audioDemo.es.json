@@ -1,39 +1,48 @@
 {
   "points": [
-    "Habla natural y fluida, sin voz robótica",
-    "Entiende lo que necesita el cliente y hace las preguntas de seguimiento adecuadas",
-    "Encuentra un hueco libre y reserva directamente en el calendario"
+    "Se presenta como IA y habla con naturalidad y fluidez",
+    "Reserva, cambia y localiza citas directamente en tu calendario",
+    "Responde dudas de productos y el estado de los pedidos de tu tienda Shopify"
   ],
+  "tracks": {
+    "booking": { "label": "Reserva y cambio de cita", "title": "Reserva y cambio de cita – fontanería" },
+    "webshop": { "label": "Tienda y estado del pedido", "title": "Duda de producto y estado del pedido – Shopify" }
+  },
   "player": {
-    "title": "Ejemplo de reserva – reformas / clínica",
-    "play": "Reproducir la grabación",
-    "pause": "Pausar la grabación",
-    "seek": "Avanzar en la grabación",
-    "of": "{{current}} de {{total}}"
+    "play": "Reproducir el ejemplo de audio",
+    "pause": "Pausar el ejemplo de audio",
+    "seek": "Avanzar o retroceder en el audio",
+    "of": "{{current}} de {{total}}",
+    "languageLabel": "Idioma:",
+    "chapters": "Capítulos",
+    "transcript": "Ver transcripción",
+    "hideTranscript": "Ocultar transcripción",
+    "ai": "Asistente de IA",
+    "customer": "Cliente"
   },
   "inline": {
-    "badge": "Ejemplo de audio · 6:38 min",
-    "title": "Escucha a la IA reservar una cita",
-    "text": "Un ejemplo real de una llamada en la que nuestro asistente telefónico con IA atiende a un cliente y reserva una cita en el calendario. La llamada es en danés: pulsa play y comprueba tú mismo la calidad.",
+    "badge": "Ejemplo de audio · {{duration}} min",
+    "title": "Escucha a la IA reservar, cambiar una cita y responder sobre un pedido",
+    "text": "Un ejemplo de llamadas a una fontanería y a una tienda online: la IA reserva un técnico, cambia la visita y responde sobre productos y el estado del pedido. Dale al play y escúchalo.",
     "cta": "Pruébalo gratis 7 días",
     "call": "Llama a la demo: {{phone}}"
   },
   "section": {
-    "badge": "Escucha una llamada real",
-    "title": "Escucha a nuestra IA atender la llamada y reservar una cita",
-    "text": "Es fácil prometer una buena voz de IA; es mejor escucharla. Este es un ejemplo de una llamada en la que un cliente llama y la IA gestiona toda la conversación y la reserva. Pulsa play y escucha la calidad.",
-    "languageNote": "La llamada de ejemplo es en danés. La IA también atiende en español, inglés y otros idiomas.",
+    "badge": "Escucha un ejemplo",
+    "title": "Escucha a la IA reservar, cambiar citas y responder sobre pedidos",
+    "text": "Es fácil prometer una buena voz de IA; mejor escucharla. Elige un ejemplo: una fontanería donde el cliente reserva una visita y luego la cambia, o una tienda online donde el cliente pregunta por un producto y por su pedido.",
+    "note": "Los ejemplos están hechos con voces de IA y clientes inventados. El email de la conversación es el nuestro.",
     "cta": "Prueba gratis 7 días",
     "call": "Llama tú mismo: {{phone}}"
   },
   "stats": {
-    "duration": "min. de llamada",
-    "language": "habla natural",
+    "duration": "min. de ejemplo",
+    "language": "idiomas",
     "availability": "lista para llamadas"
   },
-  "heroLink": "Escucha una llamada real con nuestra IA",
+  "heroLink": "Escucha un ejemplo de conversación con nuestra IA",
   "schema": {
-    "name": "Ejemplo de reserva con un asistente telefónico con IA (en danés)",
-    "description": "Grabación de un ejemplo real en el que el asistente telefónico con IA de Aibooking.dk atiende una llamada y reserva una cita para el cliente, en danés."
+    "booking": { "name": "Ejemplo de audio: la recepcionista IA reserva y cambia una visita", "description": "Ejemplo de dos llamadas a una fontanería en las que la recepcionista IA de Aibooking se presenta como IA, reserva un técnico y después cambia la visita." },
+    "webshop": { "name": "Ejemplo de audio: la IA responde sobre productos y pedidos", "description": "Ejemplo de dos llamadas a una tienda online en las que el asistente IA de Aibooking responde una duda de producto y consulta el estado del pedido en Shopify." }
   }
 }

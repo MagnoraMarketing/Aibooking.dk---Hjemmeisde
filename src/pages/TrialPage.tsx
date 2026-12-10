@@ -17,6 +17,7 @@ import type { NavigatePage } from '../types/navigation';
 import { SIGNUP_URL } from '../utils/backend';
 import PageLink from '../components/PageLink';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 interface TrialPageProps {
   onNavigate: (page: NavigatePage) => void;
@@ -68,6 +69,8 @@ function TrialPage({ onNavigate }: TrialPageProps) {
 
       {/* Real recorded example call (Danish only), right below the hero */}
       <BookingAudioDemo className="border-t border-white/10" />
+
+      <ConceptVideo pagePath="/proeveperiode" className="border-t border-white/10" />
 
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-6xl mx-auto">

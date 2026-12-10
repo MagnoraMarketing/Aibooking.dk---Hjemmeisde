@@ -1,0 +1,29 @@
+{
+  "badge": "Præsentationsvideo · 4 min",
+  "title": "Se hvordan Aibooking.dk svarer, booker og sælger – mens du arbejder",
+  "subtitle": "Fire minutter om en dansk AI-assistent til telefon, chat, stemme-widget og webshop. Følg et VVS-firma, hvor en kunde booker en besigtigelse, flytter tiden og får svar på sin ordre – uden at nogen tager telefonen.",
+  "play": "Afspil videoen",
+  "languageLabel": "Videosprog:",
+  "note": "Firmaet, kunderne og tallene i videoen er fiktive eksempler. Priserne er dem, der står på aibooking.dk. Videoen har ingen lyd – al tekst står på skærmen.",
+  "cta": "Prøv det gratis i 7 dage",
+  "chaptersLabel": "Kapitler",
+  "chapterAt": "Spring til {{time}}: {{title}}",
+  "compactTitle": "Se konceptet på 4 minutter",
+  "compactSubtitle": "Sådan svarer en AI-assistent på telefon, chat og webshop, booker og ombooker – med et fiktivt VVS-firma som eksempel.",
+  "schema": {
+    "name": "Aibooking.dk: AI-assistent til telefon, chat og webshop for små og mellemstore virksomheder",
+    "description": "Fire minutters præsentation: mistede opkald, én AI-assistent til alle kanaler, booking via stemme-widget, ombooking via chat, webshopservice, fordele, dashboard og priser."
+  },
+  "chapters": [
+    "Telefonen ringer, mens du arbejder",
+    "Aibooking.dk på 10 sekunder",
+    "De samme henvendelser hver dag",
+    "Én assistent til alle kanaler",
+    "Kunden booker via stemme-widget",
+    "Ombooking via chat",
+    "Kundeservice i webshoppen",
+    "Fordelene for din virksomhed",
+    "Dashboard og priser",
+    "Kom i gang"
+  ]
+}

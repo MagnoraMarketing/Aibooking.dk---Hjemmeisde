@@ -21,6 +21,7 @@ import BookingAudioDemo from '../components/BookingAudioDemo';
 import PageLink from '../components/PageLink';
 import type { NavigatePage } from '../types/navigation';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 interface SalonPageProps {
   onNavigate: (page: NavigatePage) => void;
@@ -59,6 +60,8 @@ function SalonPage({ onNavigate }: SalonPageProps) {
 
       {/* Real recorded example call (Danish only), right below the hero */}
       <BookingAudioDemo className="border-t border-white/10" />
+
+      <ConceptVideo pagePath="/frisoer" className="border-t border-white/10" />
 
       {/* Worked example, right up top so visitors immediately see how it plays out */}
       <IndustryScenario industry="salon" />

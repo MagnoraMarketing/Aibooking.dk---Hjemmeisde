@@ -18,6 +18,7 @@ import { BarChart3, Calendar, Clock, TrendingUp, Users, Phone, MessageSquare, Ch
 import type { NavigatePage } from '../types/navigation';
 import PageLink from '../components/PageLink';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 interface IndustriesPageProps {
   onNavigate: (page: NavigatePage) => void;
@@ -37,28 +38,28 @@ const industryKeys = ['healthcare', 'craftsman', 'office', 'ecommerce'] as const
 const industryMeta = [
   {
     page: 'healthcare' as const,
-    videoUrl: 'https://example.com/clinic-video.mp4',
+    videoStart: 72,
     bgColor: 'bg-green-50',
     accentColor: 'text-green-600',
     statIcons: [TrendingUp, Clock, Calendar, Users]
   },
   {
     page: 'craftsman' as const,
-    videoUrl: 'https://example.com/craftsman-video.mp4',
+    videoStart: 72,
     bgColor: 'bg-orange-50',
     accentColor: 'text-orange-600',
     statIcons: [TrendingUp, Clock, Phone, Users]
   },
   {
     page: 'office' as const,
-    videoUrl: 'https://example.com/office-video.mp4',
+    videoStart: 140,
     bgColor: 'bg-brand-50',
     accentColor: 'text-brand-600',
     statIcons: [TrendingUp, Clock, Phone, BarChart3]
   },
   {
     page: 'ecommerce' as const,
-    videoUrl: 'https://example.com/webshop-video.mp4',
+    videoStart: 164,
     bgColor: 'bg-brand-50',
     accentColor: 'text-brand-600',
     statIcons: [Clock, Users, MessageSquare, CheckSquare]
@@ -104,6 +105,8 @@ function IndustriesPage({ onNavigate }: IndustriesPageProps) {
 
       {/* Real recorded example call (Danish only), right below the hero */}
       <BookingAudioDemo className="border-t border-white/10" />
+
+      <ConceptVideo pagePath="/brancher" className="border-t border-white/10" />
 
       {industries.map((industry, index) => (
         <div key={index}>

@@ -1,0 +1,29 @@
+{
+  "badge": "Vidéo de présentation · 4 min",
+  "title": "Découvrez comment Aibooking.dk répond, réserve et vend pendant que vous travaillez",
+  "subtitle": "Quatre minutes sur un assistant IA pour le téléphone, le chat, le widget vocal et la boutique en ligne. Suivez une entreprise de plomberie : un client réserve une visite, la déplace et suit sa commande, sans que personne ne décroche.",
+  "play": "Lire la vidéo",
+  "languageLabel": "Langue de la vidéo :",
+  "note": "L'entreprise, les clients et les chiffres de la vidéo sont des exemples fictifs. Les tarifs sont ceux d'aibooking.dk. La vidéo est sans son : tout le texte s'affiche à l'écran.",
+  "cta": "Essayer gratuitement 7 jours",
+  "chaptersLabel": "Chapitres",
+  "chapterAt": "Aller à {{time}} : {{title}}",
+  "compactTitle": "Le concept en 4 minutes",
+  "compactSubtitle": "Comment un assistant IA gère le téléphone, le chat et la boutique, réserve et déplace les rendez-vous, avec une plomberie fictive en exemple.",
+  "schema": {
+    "name": "Aibooking.dk : assistant IA pour téléphone, chat et boutique en ligne pour TPE et PME",
+    "description": "Présentation de quatre minutes : appels manqués, un assistant IA pour tous les canaux, réservation par widget vocal, report par chat, service boutique, avantages, tableau de bord et tarifs."
+  },
+  "chapters": [
+    "Le téléphone sonne pendant que vous travaillez",
+    "Aibooking.dk en 10 secondes",
+    "Les mêmes demandes chaque jour",
+    "Un assistant pour tous les canaux",
+    "Le client réserve via le widget vocal",
+    "Report de rendez-vous par chat",
+    "Le service client de la boutique",
+    "Les avantages pour votre entreprise",
+    "Tableau de bord et tarifs",
+    "Commencer"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "badge": "Vídeo de presentación · 4 min",
+  "title": "Mira cómo Aibooking.dk responde, reserva y vende mientras tú trabajas",
+  "subtitle": "Cuatro minutos sobre un asistente de IA para teléfono, chat, widget de voz y tienda online. Sigue a una empresa de fontanería donde un cliente reserva una visita, la cambia y recibe noticias de su pedido, sin que nadie coja el teléfono.",
+  "play": "Reproducir el vídeo",
+  "languageLabel": "Idioma del vídeo:",
+  "note": "La empresa, los clientes y las cifras del vídeo son ejemplos ficticios. Los precios son los de aibooking.dk. El vídeo no tiene sonido: todo el texto aparece en pantalla.",
+  "cta": "Pruébalo gratis 7 días",
+  "chaptersLabel": "Capítulos",
+  "chapterAt": "Ir a {{time}}: {{title}}",
+  "compactTitle": "El concepto en 4 minutos",
+  "compactSubtitle": "Cómo un asistente de IA atiende teléfono, chat y tienda online, reserva y cambia citas, con una fontanería ficticia como ejemplo.",
+  "schema": {
+    "name": "Aibooking.dk: asistente de IA para teléfono, chat y tienda online para pymes",
+    "description": "Presentación de cuatro minutos: llamadas perdidas, un asistente de IA para todos los canales, reservas con widget de voz, cambios por chat, atención en la tienda online, ventajas, panel y precios."
+  },
+  "chapters": [
+    "El teléfono suena mientras trabajas",
+    "Aibooking.dk en 10 segundos",
+    "Las mismas consultas cada día",
+    "Un asistente para todos los canales",
+    "El cliente reserva con el widget de voz",
+    "Cambio de cita por chat",
+    "Atención al cliente en la tienda online",
+    "Las ventajas para tu empresa",
+    "Panel y precios",
+    "Empieza ya"
+  ]
+}

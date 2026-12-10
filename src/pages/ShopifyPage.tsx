@@ -19,6 +19,7 @@ import { SIGNUP_URL } from '../utils/backend';
 import type { SupportedLanguage } from '../i18n/config';
 import type { NavigatePage } from '../types/navigation';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 interface ShopifyPageProps {
   onNavigate: (page: NavigatePage) => void;
@@ -73,6 +74,8 @@ function ShopifyPage({ onNavigate }: ShopifyPageProps) {
         subtitle={t('hero.subtitle')}
         primaryCta={{ label: t('hero.primary'), href: SIGNUP_URL }}
       />
+
+      <ConceptVideo pagePath="/shopify" />
 
       {/* Two separate channels: the website widget and the phone agent */}
       <section className="py-20 bg-white">

@@ -14,6 +14,7 @@ import { blogPostPath, localizedUrl } from '../utils/localePaths';
 import type { NavigatePage } from '../types/navigation';
 import JsonLd from '../components/JsonLd';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 const PAGE_PATH = '/blog';
 
@@ -291,6 +292,7 @@ export default function BlogPage({ onNavigate }: BlogPageProps) {
         </div>
       </div>
 
+      <ConceptVideo pagePath="/blog" />
       <PhoneAnsweringSEO variant="pages.blog" />
       <FAQ items={blogFAQs} />
       <Footer onNavigate={onNavigate} />

@@ -27,6 +27,7 @@ import type { NavigatePage } from '../types/navigation';
 import PageLink from '../components/PageLink';
 import BookingAudioDemo from '../components/BookingAudioDemo';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
+import ConceptVideo from '../components/ConceptVideo';
 
 // Danish-worded canonical path; SEO turns it into per-language hreflang URLs.
 const PAGE_PATH = '/widget';
@@ -318,6 +319,8 @@ function WidgetPage({ onNavigate }: WidgetPageProps) {
 
         {/* Real recorded example call (Danish only), right below the hero */}
         <BookingAudioDemo className="border-t border-white/10" />
+
+        <ConceptVideo pagePath="/widget" className="border-t border-white/10" />
 
         {/* Stats */}
         <section className="py-16 bg-brand-600">

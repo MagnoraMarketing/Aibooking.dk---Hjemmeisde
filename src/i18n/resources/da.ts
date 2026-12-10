@@ -33,6 +33,7 @@ import pageHeroDa from '../locales/shared/pageHero.da.json';
 import audioDemoDa from '../locales/shared/audioDemo.da.json';
 import priceEstimateDa from '../locales/shared/priceEstimate.da.json';
 import productVideoDa from '../locales/shared/productVideo.da.json';
+import conceptVideoDa from '../locales/shared/conceptVideo.da.json';
 
 export default {
   common: commonDa,
@@ -68,4 +69,5 @@ export default {
   audioDemo: audioDemoDa,
   priceEstimate: priceEstimateDa,
   productVideo: productVideoDa,
+  conceptVideo: conceptVideoDa,
 };

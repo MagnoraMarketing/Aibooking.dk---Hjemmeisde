@@ -1,0 +1,29 @@
+{
+  "badge": "Präsentationsvideo · 4 Min.",
+  "title": "So beantwortet, bucht und verkauft Aibooking.dk – während Sie arbeiten",
+  "subtitle": "Vier Minuten über einen KI-Assistenten für Telefon, Chat, Voice-Widget und Onlineshop. Ein Sanitärbetrieb als Beispiel: Ein Kunde bucht einen Vor-Ort-Termin, verschiebt ihn und erfährt, wo seine Bestellung ist – ohne dass jemand ans Telefon geht.",
+  "play": "Video abspielen",
+  "languageLabel": "Videosprache:",
+  "note": "Firma, Kunden und Zahlen im Video sind frei erfundene Beispiele. Die Preise sind die auf aibooking.dk. Das Video hat keinen Ton – alle Texte stehen im Bild.",
+  "cta": "7 Tage kostenlos testen",
+  "chaptersLabel": "Kapitel",
+  "chapterAt": "Springe zu {{time}}: {{title}}",
+  "compactTitle": "Das Konzept in 4 Minuten",
+  "compactSubtitle": "Wie ein KI-Assistent Telefon, Chat und Onlineshop betreut, Termine bucht und verschiebt – am Beispiel eines fiktiven Sanitärbetriebs.",
+  "schema": {
+    "name": "Aibooking.dk: KI-Assistent für Telefon, Chat und Onlineshop für kleine und mittlere Unternehmen",
+    "description": "Vier Minuten Präsentation: verpasste Anrufe, ein KI-Assistent für alle Kanäle, Buchung per Voice-Widget, Umbuchung per Chat, Shop-Service, Vorteile, Dashboard und Preise."
+  },
+  "chapters": [
+    "Das Telefon klingelt, während Sie arbeiten",
+    "Aibooking.dk in 10 Sekunden",
+    "Jeden Tag dieselben Anfragen",
+    "Ein Assistent für alle Kanäle",
+    "Der Kunde bucht per Voice-Widget",
+    "Umbuchung per Chat",
+    "Kundenservice im Onlineshop",
+    "Die Vorteile für Ihren Betrieb",
+    "Dashboard und Preise",
+    "Jetzt starten"
+  ]
+}

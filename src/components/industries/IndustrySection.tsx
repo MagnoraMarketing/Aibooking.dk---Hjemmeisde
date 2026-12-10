@@ -1,11 +1,13 @@
 import { useTranslation } from 'react-i18next';
 import { CheckCircle2, BarChart3 } from 'lucide-react';
+import { ConceptVideoPlayer } from '../ConceptVideo';
 
 interface IndustrySectionProps {
   title: string;
   subtitle: string;
   description: string;
-  videoUrl: string;
+  // Where the presentation video starts for this industry (seconds).
+  videoStart: number;
   benefits: string[];
   stats: { label: string; value: string; icon: typeof BarChart3 }[];
   bgColor: string;
@@ -16,7 +18,7 @@ function IndustrySection({
   title,
   subtitle,
   description,
-  videoUrl,
+  videoStart,
   benefits,
   stats,
   bgColor,
@@ -59,15 +61,7 @@ function IndustrySection({
           </div>
 
           <div className="order-1 md:order-2">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
-              <video
-                className="w-full h-auto"
-                controls
-                poster="https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=1200"
-              >
-                <source src={videoUrl} type="video/mp4" />
-              </video>
-            </div>
+            <ConceptVideoPlayer startAt={videoStart} tone="light" />
           </div>
         </div>
 

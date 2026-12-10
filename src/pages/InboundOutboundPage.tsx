@@ -20,6 +20,7 @@ import type { NavigatePage } from '../types/navigation';
 import QuoteStarter from '../components/QuoteStarter';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
 import { ReceptionistAlternatives, ReceptionistChannels, ReceptionistCombined } from '../components/receptionist/ReceptionistSections';
+import ConceptVideo from '../components/ConceptVideo';
 
 // Danish-worded canonical path; SEO turns it into per-language hreflang URLs.
 const PAGE_PATH = '/ai-receptionist';
@@ -365,6 +366,8 @@ function InboundOutboundPage({ onNavigate }: InboundOutboundPageProps) {
 
       {/* Real recorded example call (Danish only), right below the hero */}
       <BookingAudioDemo className="border-t border-white/10" />
+
+      <ConceptVideo pagePath="/ai-receptionist" className="border-t border-white/10" />
 
       {/* The three channels: AI Voice Widget first, then inbound and outbound calls */}
       <ReceptionistChannels />

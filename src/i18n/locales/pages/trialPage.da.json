@@ -1,14 +1,17 @@
 {
   "seo": {
     "title": "Prøv AI-receptionist gratis i 7 dage | Aibooking.dk",
-    "description": "Prøv Aibooking.dk gratis i 7 dage: AI-telefonpasning, AI-widget og AI-kundeservice med 10 gratis minutter og intet betalingskort.",
+    "description": "Prøv Aibooking.dk gratis og uforpligtende i 7 dage. Book et kort intromøde, så får du gratis taletid til AI-telefonpasning og AI-widget.",
     "keywords": "AI-telefonpasning, dansk AI-receptionist, widget til webshop, AI widget til Shopify, gratis prøveperiode, prøv AI gratis, AI reception prøve, AI widget gratis, AI indgående opkald test, AI medarbejder prøve"
   },
-  "breadcrumb": { "home": "Hjem", "trial": "Prøveperiode" },
+  "breadcrumb": {
+    "home": "Hjem",
+    "trial": "Prøveperiode"
+  },
   "hero": {
     "badge": "7 dage. Ingen binding.",
     "title": "Prøv hele platformen gratis i 7 dage",
-    "subtitle": "Opret en bruger, og vi sætter din prøveperiode op sammen med dig på et kort præsentations- og onboarding-møde. Du viderestiller blot dit nuværende firmanummer til det nummer, du får tildelt, og tester AI-receptionisten på rigtige opkald.",
+    "subtitle": "Opret en gratis bruger og byg din AI-receptionist med det samme. Vil du teste på rigtige opkald, booker du et kort intromøde om ca. 7 dage – så åbner vi for din gratis taletid med det samme, og på mødet ser vi sammen på, hvordan det gik.",
     "cta_signup": "Opret bruger",
     "cta_contact": "Har du spørgsmål? Kontakt os"
   },
@@ -21,8 +24,8 @@
         "desc": "Du opretter en bruger på et par minutter og får adgang til dit eget dashboard med det samme."
       },
       {
-        "title": "Vi holder et onboarding-møde",
-        "desc": "En kort præsentation, hvor vi sammen sætter din AI-receptionist op, ud fra din branche og dine behov."
+        "title": "Book et intromøde om ca. 7 dage",
+        "desc": "Når du vil teste med tale, booker du et intromøde i dit dashboard. Så får du din gratis taletid med det samme, og du har ugen til at prøve det af, før vi tager en snak."
       },
       {
         "title": "Du viderestiller dit nummer",
@@ -38,7 +41,7 @@
     "title": "Det er inkluderet i din prøveperiode",
     "subtitle": "7 dages fuld adgang til platformen, uden beregning",
     "voice_label": "Taletid",
-    "voice_value": "10 gratis minutter",
+    "voice_value": "Gratis minutter, når du har booket et intromøde",
     "sms_label": "Widget",
     "sms_value": "Chat og voice på hjemmesiden",
     "email_label": "Kalender",
@@ -61,6 +64,10 @@
     "title": "Ofte stillede spørgsmål om prøveperioden",
     "items": [
       {
+        "title": "Hvorfor skal jeg booke et møde for at få gratis taletid?",
+        "desc": "Kontoen er altid gratis og uforpligtende at oprette og bygge i. Taletiden koster os rigtige penge, så den åbner vi, når du har booket et kort intromøde ca. 7 dage frem. Så har du ugen til at prøve det af, og på mødet ser vi sammen på resultatet og svarer på dine spørgsmål."
+      },
+      {
         "title": "Skal jeg selv sætte noget teknisk op?",
         "desc": "Nej. Du skal blot viderestille dit eksisterende firmanummer til det nummer, vi tildeler dig — resten sætter vi op sammen med dig på onboarding-mødet."
       },
@@ -80,7 +87,7 @@
   },
   "finalCta": {
     "title": "Klar til at teste din egen AI-receptionist?",
-    "subtitle": "Opret din bruger nu, så aftaler vi et onboarding-møde og har dig i gang med prøveperioden på ingen tid.",
+    "subtitle": "Opret din gratis bruger nu, og book et intromøde i dashboardet, når du vil have din gratis taletid.",
     "cta_signup": "Opret bruger og kom i gang"
   }
 }

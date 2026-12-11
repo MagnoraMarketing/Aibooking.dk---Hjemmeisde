@@ -1,0 +1,26 @@
+{
+  "badge": "Intégration Shopify",
+  "title": "Votre boutique en ligne répond seule,",
+  "highlight": "commandes et stock compris",
+  "subtitle": "Connectez Shopify en quelques minutes : l'assistant IA répond à vos clients à partir de vos vrais produits, stocks et commandes – dans le chat, le widget vocal et au téléphone.",
+  "steps": [
+    {
+      "title": "Connecter Shopify en lecture seule",
+      "text": "Connectez-vous à votre boutique depuis le tableau de bord et autorisez l'accès aux produits et commandes. Sans code ni plugin."
+    },
+    {
+      "title": "Questions produits, stock et livraison",
+      "text": "L'assistant trouve le bon produit, indique s'il est en stock et le prix de la livraison."
+    },
+    {
+      "title": "Suivi de commande",
+      "text": "Le client donne son numéro de commande, l'assistant consulte le statut et le lien de suivi – même le samedi soir."
+    }
+  ],
+  "readOnly": "L'assistant lit seulement les données. Il ne modifie aucune commande et n'encaisse aucun paiement : le client achète toujours dans votre boutique.",
+  "ctaShopify": "Voir l'intégration Shopify",
+  "ctaVideos": "Tous les guides vidéo",
+  "videoTitle": "Guide : Shopify et boutique en ligne",
+  "play": "Lire",
+  "videoNote": "Guide du tableau de bord · données d'exemple fictives"
+}

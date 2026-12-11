@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Prueba Gratis la Recepcionista con IA 7 Días | Aibooking.dk",
-    "description": "Prueba Aibooking.dk gratis 7 días. Desvía tu número y prueba el agente telefónico y el widget web con IA con 10 minutos gratis, sin tarjeta.",
+    "description": "Prueba Aibooking.dk gratis y sin compromiso durante 7 días. Reserva una breve reunión de introducción y consigue minutos de conversación gratis.",
     "keywords": "atención telefónica con IA, recepcionista virtual con IA, widget para tienda online, widget de IA para Shopify, prueba gratuita, prueba de 7 días, prueba recepcionista de ia, probar asistente telefónico de ia, llamada de incorporación, desvío de número de teléfono"
   },
   "breadcrumb": {
@@ -11,7 +11,7 @@
   "hero": {
     "badge": "7 días. Sin compromiso.",
     "title": "Prueba toda la plataforma gratis durante 7 días",
-    "subtitle": "Crea una cuenta y configuraremos tu prueba contigo en una breve llamada de presentación e incorporación. Solo tienes que desviar tu número comercial actual al número que se te asigne, y probar la recepcionista de IA con llamadas reales.",
+    "subtitle": "Crea una cuenta gratuita y monta tu recepcionista con IA al momento. Cuando quieras probar con llamadas reales, reservas una breve reunión de introducción dentro de unos 7 días: desbloqueamos tus minutos gratis al instante y en la reunión vemos juntos cómo ha ido.",
     "cta_signup": "Crear una cuenta",
     "cta_contact": "¿Tienes preguntas? Contáctanos"
   },
@@ -24,8 +24,8 @@
         "desc": "Te registras en un par de minutos y obtienes acceso inmediato a tu propio panel."
       },
       {
-        "title": "Hacemos una llamada de incorporación",
-        "desc": "Una breve presentación en la que configuramos juntos tu recepcionista de IA, según tu sector y tus necesidades."
+        "title": "Reserva una reunión dentro de unos 7 días",
+        "desc": "Cuando quieras probar con voz, reservas la reunión de introducción desde tu panel. Recibes los minutos gratis al momento y tienes la semana para probarlo antes de hablar."
       },
       {
         "title": "Desvías tu número",
@@ -41,7 +41,7 @@
     "title": "Qué incluye tu prueba",
     "subtitle": "7 días de acceso completo a la plataforma, sin coste alguno",
     "voice_label": "Tiempo de conversación",
-    "voice_value": "10 minutos gratis",
+    "voice_value": "Minutos gratis al reservar la reunión de introducción",
     "sms_label": "Widget",
     "sms_value": "Chat y voz en tu web",
     "email_label": "Calendario",
@@ -64,6 +64,10 @@
     "title": "Preguntas frecuentes sobre la prueba",
     "items": [
       {
+        "title": "¿Por qué tengo que reservar una reunión para tener minutos gratis?",
+        "desc": "Crear la cuenta y trabajar en ella es siempre gratis y sin compromiso. Los minutos de conversación nos cuestan dinero real, así que los desbloqueamos cuando reservas una breve reunión de introducción dentro de unos 7 días. Tienes la semana para probarlo y en la reunión revisamos juntos los resultados."
+      },
+      {
         "title": "¿Tengo que configurar algo técnico yo mismo?",
         "desc": "No. Solo tienes que desviar tu número comercial actual al número que te asignamos — configuramos todo lo demás contigo en la llamada de incorporación."
       },
@@ -83,7 +87,7 @@
   },
   "finalCta": {
     "title": "¿Listo para probar tu propia recepcionista de IA?",
-    "subtitle": "Crea tu cuenta ahora y concertaremos una llamada de incorporación para ponerte en marcha con tu prueba enseguida.",
+    "subtitle": "Crea tu cuenta gratuita ahora y reserva la reunión de introducción en el panel cuando quieras tus minutos gratis.",
     "cta_signup": "Crear cuenta y empezar"
   }
 }

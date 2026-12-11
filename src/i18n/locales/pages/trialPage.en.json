@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Try the AI Receptionist Free for 7 Days | Aibooking.dk",
-    "description": "Try Aibooking.dk free for 7 days. Forward your number and test the AI phone agent and website widget with 10 free minutes. No card needed.",
+    "description": "Try Aibooking.dk free and with no obligation for 7 days. Book a short intro meeting and get free talk time for AI phone answering and the AI widget.",
     "keywords": "AI phone answering, AI receptionist, webshop widget, AI widget for Shopify, free trial, 7-day trial, AI receptionist trial, test AI phone assistant, onboarding call, phone number forwarding"
   },
   "breadcrumb": {
@@ -11,7 +11,7 @@
   "hero": {
     "badge": "7 days. No commitment.",
     "title": "Try the whole platform free for 7 days",
-    "subtitle": "Create an account and we'll set up your trial together with you on a short presentation and onboarding call. You simply forward your current business number to the number you're assigned, and test the AI receptionist on real calls.",
+    "subtitle": "Create a free account and build your AI receptionist straight away. When you want to test on real calls, you book a short intro meeting about 7 days out – we unlock your free talk time immediately, and at the meeting we look at how it went together.",
     "cta_signup": "Create an account",
     "cta_contact": "Have questions? Contact us"
   },
@@ -24,8 +24,8 @@
         "desc": "You sign up in a couple of minutes and get access to your own dashboard right away."
       },
       {
-        "title": "We hold an onboarding call",
-        "desc": "A short presentation where we set up your AI receptionist together, based on your industry and needs."
+        "title": "Book an intro meeting about 7 days out",
+        "desc": "When you want to test with voice, you book an intro meeting in your dashboard. You get your free talk time straight away and have the week to try it before we talk."
       },
       {
         "title": "You forward your number",
@@ -41,7 +41,7 @@
     "title": "What's included in your trial",
     "subtitle": "7 days of full access to the platform, free of charge",
     "voice_label": "Talk time",
-    "voice_value": "10 free minutes",
+    "voice_value": "Free minutes once you have booked an intro meeting",
     "sms_label": "Widget",
     "sms_value": "Chat and voice on your website",
     "email_label": "Calendar",
@@ -64,6 +64,10 @@
     "title": "Frequently asked questions about the trial",
     "items": [
       {
+        "title": "Why do I book a meeting to get free talk time?",
+        "desc": "Creating and building in your account is always free and without obligation. Talk time costs us real money, so we unlock it once you have booked a short intro meeting about 7 days out. You get the week to try it, and at the meeting we review the results together and answer your questions."
+      },
+      {
         "title": "Do I need to set anything technical up myself?",
         "desc": "No. You just forward your existing business number to the number we assign you — we set up everything else together with you on the onboarding call."
       },
@@ -83,7 +87,7 @@
   },
   "finalCta": {
     "title": "Ready to test your own AI receptionist?",
-    "subtitle": "Create your account now, and we'll arrange an onboarding call and have you up and running with your trial in no time.",
+    "subtitle": "Create your free account now, and book an intro meeting in the dashboard when you want your free talk time.",
     "cta_signup": "Create an account and get started"
   }
 }

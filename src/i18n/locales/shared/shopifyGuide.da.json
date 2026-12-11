@@ -1,0 +1,26 @@
+{
+  "badge": "Shopify-integration",
+  "title": "Din webshop svarer selv –",
+  "highlight": "også om ordrer og lager",
+  "subtitle": "Forbind Shopify på få minutter, og AI-assistenten kan svare kunderne ud fra dine rigtige produkter, lagertal og ordrer – i chatten, stemme-widgetten og telefonen.",
+  "steps": [
+    {
+      "title": "Forbind Shopify med læseadgang",
+      "text": "Log ind på din butik fra dashboardet og giv adgang til produkter og ordrer. Ingen kode og intet plugin."
+    },
+    {
+      "title": "Produktspørgsmål med lager og levering",
+      "text": "Assistenten finder det rigtige produkt, fortæller om det er på lager, og hvad levering koster."
+    },
+    {
+      "title": "Ordrestatus og sporing",
+      "text": "Kunden oplyser ordrenummer, og assistenten slår status og track & trace op – også lørdag aften."
+    }
+  ],
+  "readOnly": "Assistenten læser kun data. Den ændrer ikke ordrer og tager ikke imod betaling – kunden handler selv i din webshop.",
+  "ctaShopify": "Se Shopify-integrationen",
+  "ctaVideos": "Alle videoguides",
+  "videoTitle": "Guide: Shopify & webshop",
+  "play": "Afspil",
+  "videoNote": "Guide fra dashboardet · fiktive eksempeldata"
+}

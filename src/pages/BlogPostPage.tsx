@@ -13,6 +13,8 @@ import type { NavigatePage } from '../types/navigation';
 import JsonLd from '../components/JsonLd';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
 import ConceptVideo from '../components/ConceptVideo';
+import BlogPostVideo from '../components/BlogPostVideo';
+import { blogCoverImage, hasBlogVideo } from '../content/blogVideos';
 
 // The FAQ component takes every site language at once.
 const toFAQItems = (post: BlogPost): FAQItem[] => {
@@ -112,7 +114,7 @@ export default function BlogPostPage({ postSlug, onNavigate }: BlogPostPageProps
 
   // Social networks don't render SVG previews, so share/schema images use the
   // JPEG rendered next to each SVG cover (scripts/render-blog-cover-images.mjs).
-  const shareImage = `https://www.aibooking.dk${post.image_url.replace(/\.svg$/, '.jpg')}`;
+  const shareImage = `https://www.aibooking.dk${hasBlogVideo(post.slug, lang) ? blogCoverImage(post, lang) : post.image_url.replace(/\.svg$/, '.jpg')}`;
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -224,13 +226,19 @@ export default function BlogPostPage({ postSlug, onNavigate }: BlogPostPageProps
         </header>
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="-mt-28 md:-mt-36 relative z-10 aspect-[21/9] rounded-3xl overflow-hidden mb-12 shadow-2xl ring-1 ring-white/10">
-            <img
-              src={post.image_url}
-              alt={getTitle()}
-              className="w-full h-full object-cover"
-            />
-          </div>
+          {hasBlogVideo(post.slug, lang) ? (
+            <div className="-mt-28 md:-mt-36 relative z-10 aspect-video rounded-3xl overflow-hidden mb-12 shadow-2xl ring-1 ring-white/10 bg-ink-950">
+              <BlogPostVideo slug={post.slug} title={getTitle()} description={getExcerpt()} />
+            </div>
+          ) : (
+            <div className="-mt-28 md:-mt-36 relative z-10 aspect-[21/9] rounded-3xl overflow-hidden mb-12 shadow-2xl ring-1 ring-white/10">
+              <img
+                src={post.image_url}
+                alt={getTitle()}
+                className="w-full h-full object-cover"
+              />
+            </div>
+          )}
 
           {post.audioDemo === 'top' && <BookingAudioDemo variant="inline" className="mb-12" />}
 
@@ -285,7 +293,7 @@ export default function BlogPostPage({ postSlug, onNavigate }: BlogPostPageProps
                 >
                   <div className="aspect-video overflow-hidden bg-ink-100">
                     <img
-                      src={relatedPost.image_url}
+                      src={blogCoverImage(relatedPost, lang)}
                       alt={getRelatedTitle(relatedPost)}
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                     />

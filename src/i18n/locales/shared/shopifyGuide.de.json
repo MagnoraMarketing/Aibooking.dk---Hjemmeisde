@@ -1,0 +1,26 @@
+{
+  "badge": "Shopify-Integration",
+  "title": "Ihr Onlineshop antwortet selbst –",
+  "highlight": "auch zu Bestellungen und Lager",
+  "subtitle": "Verbinden Sie Shopify in wenigen Minuten, und der KI-Assistent beantwortet Kundenfragen anhand Ihrer echten Produkte, Lagerbestände und Bestellungen – im Chat, im Sprach-Widget und am Telefon.",
+  "steps": [
+    {
+      "title": "Shopify mit Lesezugriff verbinden",
+      "text": "Melden Sie sich im Dashboard bei Ihrem Shop an und erlauben Sie den Zugriff auf Produkte und Bestellungen. Ohne Code, ohne Plugin."
+    },
+    {
+      "title": "Produktfragen mit Lager und Versand",
+      "text": "Der Assistent findet das passende Produkt und sagt, ob es vorrätig ist und was der Versand kostet."
+    },
+    {
+      "title": "Bestellstatus und Sendungsverfolgung",
+      "text": "Der Kunde nennt seine Bestellnummer, und der Assistent schaut Status und Tracking-Link nach – auch am Samstagabend."
+    }
+  ],
+  "readOnly": "Der Assistent liest nur Daten. Er ändert keine Bestellungen und nimmt keine Zahlungen an – gekauft wird weiterhin in Ihrem Shop.",
+  "ctaShopify": "Zur Shopify-Integration",
+  "ctaVideos": "Alle Videoanleitungen",
+  "videoTitle": "Anleitung: Shopify & Onlineshop",
+  "play": "Abspielen",
+  "videoNote": "Anleitung aus dem Dashboard · fiktive Beispieldaten"
+}

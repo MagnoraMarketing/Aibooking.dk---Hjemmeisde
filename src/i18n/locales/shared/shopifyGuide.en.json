@@ -1,0 +1,26 @@
+{
+  "badge": "Shopify integration",
+  "title": "Your online store answers itself –",
+  "highlight": "orders and stock included",
+  "subtitle": "Connect Shopify in a few minutes and the AI assistant answers customers from your real products, stock levels and orders – in chat, the voice widget and on the phone.",
+  "steps": [
+    {
+      "title": "Connect Shopify with read access",
+      "text": "Sign in to your store from the dashboard and allow access to products and orders. No code, no plugin."
+    },
+    {
+      "title": "Product questions with stock and shipping",
+      "text": "The assistant finds the right product and tells the customer whether it is in stock and what shipping costs."
+    },
+    {
+      "title": "Order status and tracking",
+      "text": "The customer gives an order number and the assistant looks up the status and tracking link – even on a Saturday night."
+    }
+  ],
+  "readOnly": "The assistant only reads data. It never changes orders or takes payments – customers still check out in your store.",
+  "ctaShopify": "See the Shopify integration",
+  "ctaVideos": "All video guides",
+  "videoTitle": "Guide: Shopify & online store",
+  "play": "Play",
+  "videoNote": "Dashboard guide · fictional sample data"
+}

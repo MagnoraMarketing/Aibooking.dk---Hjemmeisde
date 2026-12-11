@@ -1,0 +1,26 @@
+{
+  "badge": "Integración con Shopify",
+  "title": "Tu tienda online responde sola,",
+  "highlight": "también sobre pedidos y stock",
+  "subtitle": "Conecta Shopify en pocos minutos y el asistente de IA responde a tus clientes con tus productos, existencias y pedidos reales: en el chat, el widget de voz y por teléfono.",
+  "steps": [
+    {
+      "title": "Conecta Shopify con acceso de lectura",
+      "text": "Inicia sesión en tu tienda desde el panel y da acceso a productos y pedidos. Sin código ni plugins."
+    },
+    {
+      "title": "Preguntas sobre productos, stock y envío",
+      "text": "El asistente encuentra el producto adecuado e indica si hay existencias y cuánto cuesta el envío."
+    },
+    {
+      "title": "Estado del pedido y seguimiento",
+      "text": "El cliente da su número de pedido y el asistente consulta el estado y el enlace de seguimiento, incluso un sábado por la noche."
+    }
+  ],
+  "readOnly": "El asistente solo lee datos. No modifica pedidos ni cobra pagos: el cliente compra en tu tienda como siempre.",
+  "ctaShopify": "Ver la integración con Shopify",
+  "ctaVideos": "Todas las videoguías",
+  "videoTitle": "Guía: Shopify y tienda online",
+  "play": "Reproducir",
+  "videoNote": "Guía del panel · datos de ejemplo ficticios"
+}

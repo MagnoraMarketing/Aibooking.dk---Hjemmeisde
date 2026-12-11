@@ -20,6 +20,7 @@ import type { SupportedLanguage } from '../i18n/config';
 import type { NavigatePage } from '../types/navigation';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
 import ConceptVideo from '../components/ConceptVideo';
+import ShopifyGuideSection from '../components/ShopifyGuideSection';
 import BookingAudioDemo from '../components/BookingAudioDemo';
 
 interface ShopifyPageProps {
@@ -78,6 +79,7 @@ function ShopifyPage({ onNavigate }: ShopifyPageProps) {
 
       <ConceptVideo pagePath="/shopify" />
       <BookingAudioDemo track="webshop" className="border-t border-white/10" />
+      <ShopifyGuideSection onNavigate={onNavigate} showShopifyLink={false} className="border-t border-white/10" />
 
       {/* Two separate channels: the website widget and the phone agent */}
       <section className="py-20 bg-white">

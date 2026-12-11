@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Essai Gratuit Réceptionniste IA – 7 Jours | Aibooking.dk",
-    "description": "Essayez Aibooking.dk gratuitement 7 jours. Transférez votre numéro et testez l'agent téléphonique et le widget IA avec 10 minutes offertes.",
+    "description": "Essayez Aibooking.dk gratuitement et sans engagement pendant 7 jours. Réservez un court rendez-vous et obtenez du temps de parole gratuit.",
     "keywords": "permanence téléphonique IA, réceptionniste virtuel IA, widget pour boutique en ligne, widget IA pour Shopify, essai gratuit, essai de 7 jours, essai réceptionniste IA, tester assistant téléphonique IA, appel d'onboarding, transfert de numéro de téléphone"
   },
   "breadcrumb": {
@@ -11,7 +11,7 @@
   "hero": {
     "badge": "7 jours. Sans engagement.",
     "title": "Essayez toute la plateforme gratuitement pendant 7 jours",
-    "subtitle": "Créez un compte et nous configurons votre essai avec vous lors d'un court appel de présentation et d'onboarding. Il vous suffit de transférer votre numéro professionnel actuel vers le numéro qui vous est attribué, et de tester la réceptionniste IA sur de vrais appels.",
+    "subtitle": "Créez un compte gratuit et construisez votre réceptionniste IA tout de suite. Pour tester sur de vrais appels, réservez un court rendez-vous de présentation dans environ 7 jours : nous débloquons aussitôt votre temps de parole gratuit, et au rendez-vous nous faisons le point ensemble.",
     "cta_signup": "Créer un compte",
     "cta_contact": "Des questions ? Contactez-nous"
   },
@@ -24,8 +24,8 @@
         "desc": "Vous vous inscrivez en quelques minutes et accédez immédiatement à votre propre tableau de bord."
       },
       {
-        "title": "Nous organisons un appel d'onboarding",
-        "desc": "Une courte présentation où nous configurons ensemble votre réceptionniste IA, selon votre secteur et vos besoins."
+        "title": "Réservez un rendez-vous dans environ 7 jours",
+        "desc": "Quand vous voulez tester à la voix, réservez le rendez-vous depuis votre tableau de bord. Vous recevez le temps gratuit tout de suite et avez la semaine pour essayer."
       },
       {
         "title": "Vous transférez votre numéro",
@@ -41,7 +41,7 @@
     "title": "Ce qui est inclus dans votre essai",
     "subtitle": "7 jours d'accès complet à la plateforme, sans frais",
     "voice_label": "Temps de parole",
-    "voice_value": "10 minutes offertes",
+    "voice_value": "Minutes gratuites dès la réservation du rendez-vous",
     "sms_label": "Widget",
     "sms_value": "Chat et voix sur votre site",
     "email_label": "Agenda",
@@ -64,6 +64,10 @@
     "title": "Questions fréquentes sur l'essai",
     "items": [
       {
+        "title": "Pourquoi réserver un rendez-vous pour obtenir le temps de parole gratuit ?",
+        "desc": "Créer le compte et y travailler est toujours gratuit et sans engagement. Le temps de parole nous coûte de l'argent réel : nous le débloquons dès que vous avez réservé un court rendez-vous dans environ 7 jours. Vous avez la semaine pour essayer, et au rendez-vous nous analysons les résultats ensemble."
+      },
+      {
         "title": "Dois-je configurer quelque chose de technique moi-même ?",
         "desc": "Non. Il vous suffit de transférer votre numéro professionnel actuel vers le numéro que nous vous attribuons — nous configurons tout le reste avec vous lors de l'appel d'onboarding."
       },
@@ -83,7 +87,7 @@
   },
   "finalCta": {
     "title": "Prêt à tester votre propre réceptionniste IA ?",
-    "subtitle": "Créez votre compte dès maintenant, et nous organiserons un appel d'onboarding pour vous lancer rapidement dans votre essai.",
+    "subtitle": "Créez votre compte gratuit maintenant et réservez un rendez-vous dans le tableau de bord quand vous voulez votre temps de parole gratuit.",
     "cta_signup": "Créer un compte et démarrer"
   }
 }

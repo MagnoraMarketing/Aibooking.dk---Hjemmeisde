@@ -12,6 +12,7 @@ import type { NavigatePage } from '../types/navigation';
 import JsonLd from '../components/JsonLd';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
 import ConceptVideo from '../components/ConceptVideo';
+import { blogCoverImage } from '../content/blogVideos';
 
 interface BlogCategoryPageProps {
   categorySlug: string;
@@ -129,7 +130,7 @@ export default function BlogCategoryPage({ categorySlug, onNavigate }: BlogCateg
                     <a href={blogPostPath(lang, post.slug)} className="block">
                       <div className="aspect-video overflow-hidden bg-ink-100">
                         <img
-                          src={post.image_url}
+                          src={blogCoverImage(post, lang)}
                           alt={getTitle(post)}
                           className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                         />

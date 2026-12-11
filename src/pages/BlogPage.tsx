@@ -15,6 +15,7 @@ import type { NavigatePage } from '../types/navigation';
 import JsonLd from '../components/JsonLd';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
 import ConceptVideo from '../components/ConceptVideo';
+import { blogCoverImage } from '../content/blogVideos';
 
 const PAGE_PATH = '/blog';
 
@@ -208,9 +209,9 @@ export default function BlogPage({ onNavigate }: BlogPageProps) {
                         <div className="grid lg:grid-cols-2 gap-6 sm:gap-8">
                           <div className="aspect-[16/10] lg:aspect-auto overflow-hidden">
                             <img
-                              src={filteredPosts[0].image_url}
+                              src={blogCoverImage(filteredPosts[0], lang)}
                               alt={getTitle(filteredPosts[0])}
-                              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                              className="w-full h-full object-cover object-left group-hover:scale-105 transition-transform duration-500"
                             />
                           </div>
                           <div className="p-6 sm:p-8 lg:p-12 flex flex-col justify-center">
@@ -255,7 +256,7 @@ export default function BlogPage({ onNavigate }: BlogPageProps) {
                       <a href={blogPostPath(lang, post.slug)} className="block">
                         <div className="aspect-video overflow-hidden bg-ink-100">
                           <img
-                            src={post.image_url}
+                            src={blogCoverImage(post, lang)}
                             alt={getTitle(post)}
                             className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                           />

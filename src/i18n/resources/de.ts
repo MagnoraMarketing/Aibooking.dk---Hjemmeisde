@@ -35,6 +35,7 @@ import audioDemoDe from '../locales/shared/audioDemo.de.json';
 import priceEstimateDe from '../locales/shared/priceEstimate.de.json';
 import productVideoDe from '../locales/shared/productVideo.de.json';
 import conceptVideoDe from '../locales/shared/conceptVideo.de.json';
+import shopifyGuideDe from '../locales/shared/shopifyGuide.de.json';
 
 export default {
   common: commonDe,
@@ -72,4 +73,5 @@ export default {
   priceEstimate: priceEstimateDe,
   productVideo: productVideoDe,
   conceptVideo: conceptVideoDe,
+  shopifyGuide: shopifyGuideDe,
 };

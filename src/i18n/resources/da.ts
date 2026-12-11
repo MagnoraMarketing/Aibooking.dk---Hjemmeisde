@@ -35,6 +35,7 @@ import audioDemoDa from '../locales/shared/audioDemo.da.json';
 import priceEstimateDa from '../locales/shared/priceEstimate.da.json';
 import productVideoDa from '../locales/shared/productVideo.da.json';
 import conceptVideoDa from '../locales/shared/conceptVideo.da.json';
+import shopifyGuideDa from '../locales/shared/shopifyGuide.da.json';
 
 export default {
   common: commonDa,
@@ -72,4 +73,5 @@ export default {
   priceEstimate: priceEstimateDa,
   productVideo: productVideoDa,
   conceptVideo: conceptVideoDa,
+  shopifyGuide: shopifyGuideDa,
 };

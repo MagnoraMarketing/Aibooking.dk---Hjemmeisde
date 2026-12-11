@@ -8,6 +8,7 @@ import AppQrSection from '../components/AppQrSection';
 import FAQ from '../components/FAQ';
 import { ecommerceFAQs } from '../content/faq';
 import PageLink from '../components/PageLink';
+import ShopifyGuideSection from '../components/ShopifyGuideSection';
 import SEO from '../components/SEO';
 import WidgetCapabilitiesSEO from '../components/WidgetCapabilitiesSEO';
 import { createBreadcrumbSchema } from '../utils/structuredData';
@@ -80,6 +81,7 @@ function EcommercePage({ onNavigate }: EcommercePageProps) {
       <BookingAudioDemo track="webshop" className="border-t border-white/10" />
 
       <ConceptVideo pagePath="/webshop" className="border-t border-white/10" />
+      <ShopifyGuideSection onNavigate={onNavigate} className="border-t border-white/10" />
 
       <DashboardShowcase variant="ecommerce" className="py-20 md:py-28 bg-white" />
 

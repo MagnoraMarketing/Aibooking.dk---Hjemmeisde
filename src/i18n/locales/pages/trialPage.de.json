@@ -1,14 +1,17 @@
 {
   "seo": {
     "title": "7 Tage kostenlos testen – KI-Rezeptionist | Aibooking.dk",
-    "description": "Testen Sie Aibooking.dk 7 Tage kostenlos. Leiten Sie Ihre Nummer um und testen Sie KI-Telefon und Website-Widget mit 10 Freiminuten.",
+    "description": "Testen Sie Aibooking.dk 7 Tage kostenlos und unverbindlich. Buchen Sie ein kurzes Kennenlerngespräch und erhalten Sie kostenlose Sprechzeit.",
     "keywords": "KI-Rezeptionist testen, KI-Telefonservice kostenlos testen, kostenlose Testphase, 7 Tage gratis, KI-Telefonassistent testen, Onboarding-Gespräch, Rufumleitung, KI-Telefonservice"
   },
-  "breadcrumb": { "home": "Startseite", "trial": "Kostenlose Testphase" },
+  "breadcrumb": {
+    "home": "Startseite",
+    "trial": "Kostenlose Testphase"
+  },
   "hero": {
     "badge": "7 Tage. Unverbindlich.",
     "title": "Testen Sie die gesamte Plattform 7 Tage kostenlos",
-    "subtitle": "Erstellen Sie ein Konto, und wir richten Ihre Testphase gemeinsam mit Ihnen in einem kurzen Präsentations- und Onboarding-Gespräch ein. Sie leiten einfach Ihre bisherige Geschäftsnummer auf die Ihnen zugewiesene Nummer um und testen den KI-Rezeptionisten mit echten Anrufen.",
+    "subtitle": "Erstellen Sie ein kostenloses Konto und bauen Sie Ihre KI-Rezeption sofort auf. Wenn Sie mit echten Anrufen testen möchten, buchen Sie ein kurzes Kennenlerngespräch in etwa 7 Tagen – wir schalten Ihre kostenlose Sprechzeit sofort frei und schauen im Gespräch gemeinsam, wie es lief.",
     "cta_signup": "Konto erstellen",
     "cta_contact": "Fragen? Kontaktieren Sie uns"
   },
@@ -21,8 +24,8 @@
         "desc": "Die Anmeldung dauert nur ein paar Minuten, und Sie erhalten sofort Zugang zu Ihrem eigenen Dashboard."
       },
       {
-        "title": "Onboarding-Gespräch",
-        "desc": "Eine kurze Präsentation, in der wir Ihren KI-Rezeptionisten gemeinsam einrichten – passend zu Ihrer Branche und Ihrem Bedarf."
+        "title": "Kennenlerngespräch in etwa 7 Tagen buchen",
+        "desc": "Wenn Sie mit Sprache testen möchten, buchen Sie das Gespräch im Dashboard. Sie erhalten die kostenlose Sprechzeit sofort und haben die Woche zum Ausprobieren."
       },
       {
         "title": "Nummer umleiten",
@@ -38,7 +41,7 @@
     "title": "Das ist in Ihrer Testphase enthalten",
     "subtitle": "7 Tage voller Zugriff auf die Plattform, kostenlos",
     "voice_label": "Gesprächszeit",
-    "voice_value": "10 Freiminuten",
+    "voice_value": "Kostenlose Minuten nach Buchung des Kennenlerngesprächs",
     "sms_label": "Widget",
     "sms_value": "Chat und Voice auf Ihrer Website",
     "email_label": "Kalender",
@@ -61,6 +64,10 @@
     "title": "Häufige Fragen zur Testphase",
     "items": [
       {
+        "title": "Warum buche ich ein Gespräch, um kostenlose Sprechzeit zu bekommen?",
+        "desc": "Das Konto anzulegen und darin zu arbeiten ist immer kostenlos und unverbindlich. Sprechzeit kostet uns echtes Geld, deshalb schalten wir sie frei, sobald Sie ein kurzes Kennenlerngespräch in etwa 7 Tagen gebucht haben. Sie haben die Woche zum Testen, und im Gespräch werten wir die Ergebnisse gemeinsam aus."
+      },
+      {
         "title": "Muss ich selbst etwas Technisches einrichten?",
         "desc": "Nein. Sie leiten nur Ihre bestehende Geschäftsnummer auf die Nummer um, die wir Ihnen zuweisen – alles andere richten wir gemeinsam im Onboarding-Gespräch ein."
       },
@@ -80,7 +87,7 @@
   },
   "finalCta": {
     "title": "Bereit, Ihren eigenen KI-Rezeptionisten zu testen?",
-    "subtitle": "Erstellen Sie jetzt Ihr Konto – wir vereinbaren ein Onboarding-Gespräch, und Ihre Testphase läuft im Handumdrehen.",
+    "subtitle": "Erstellen Sie jetzt Ihr kostenloses Konto und buchen Sie im Dashboard ein Kennenlerngespräch, wenn Sie Ihre kostenlose Sprechzeit möchten.",
     "cta_signup": "Konto erstellen und loslegen"
   }
 }

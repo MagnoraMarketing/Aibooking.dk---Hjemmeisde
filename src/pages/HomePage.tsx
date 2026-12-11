@@ -22,6 +22,7 @@ import { localizedUrl } from '../utils/localePaths';
 import type { NavigatePage } from '../types/navigation';
 import PhoneAnsweringSEO from '../components/PhoneAnsweringSEO';
 import ConceptVideo from '../components/ConceptVideo';
+import ShopifyGuideSection from '../components/ShopifyGuideSection';
 
 interface HomePageProps {
   onNavigate: (page: NavigatePage) => void;
@@ -59,6 +60,7 @@ function HomePage({ onNavigate }: HomePageProps) {
       <ReceptionistShowcase onNavigate={onNavigate} />
       <Features />
       <DashboardShowcase variant="frisor" alternatives={['ecommerce']} className="py-20 md:py-28 bg-ink-50/60" />
+      <ShopifyGuideSection onNavigate={onNavigate} />
       <CTA />
       <RelatedGuides slugs={['ai-reception-virtuel-receptionist', 'hvad-koster-en-ai-receptionist', 'ai-receptionist-vs-telefonpasning', 'hvordan-lyder-en-dansk-ai-receptionist', 'komplet-ai-automatisering-widget-telefon-booking', 'nyeste-ai-teknologi-2026']} />
       <PhoneAnsweringSEO variant="pages.home" />

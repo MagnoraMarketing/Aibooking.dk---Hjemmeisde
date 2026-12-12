@@ -95,9 +95,9 @@ function App() {
   };
 
   useEffect(() => {
-    // The URL decides the language; visitors whose browser prefers another
-    // one are offered it by <LanguageSuggestion> instead of being redirected,
-    // so people and crawlers always get the page they asked for.
+    // The URL decides the language. A visitor arriving from outside the site
+    // has already been sent to their browser's language by the script in
+    // index.html; anyone else is offered it by <LanguageSuggestion>.
     syncFromLocation();
     window.addEventListener('popstate', syncFromLocation);
     return () => window.removeEventListener('popstate', syncFromLocation);

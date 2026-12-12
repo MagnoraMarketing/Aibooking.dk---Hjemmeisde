@@ -16,8 +16,10 @@ const COPY: Record<SupportedLanguage, { text: string; action: string; dismiss: s
 
 /**
  * Offers the visitor's browser language when the page is shown in another
- * one. The URL always decides the language: Google advises against redirecting
- * by browser language, and a link someone shares must open the page it names.
+ * one. Visitors arriving from outside the site are already switched to it by
+ * the script in index.html; this covers the rest (browsers in a language the
+ * site doesn't have, who are offered English, and visits where that script
+ * stays out of the way). Closing it stops both.
  */
 export default function LanguageSuggestion() {
   const { i18n } = useTranslation();

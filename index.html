@@ -9,6 +9,41 @@
     <meta name="theme-color" content="#2563eb" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <!-- Language: a visitor landing on a page from outside the site sees it in
+         their browser's language when the site has that language (/, /en, /es,
+         /de, /fr), before anything is painted. Not for crawlers and previews
+         (they get the page the URL names, so every language stays indexed),
+         not when moving around the site, and not once the visitor has picked
+         a language in the menu or closed the language suggestion: then the
+         URL decides. Browsers in other languages get the suggestion of
+         English from <LanguageSuggestion> instead. Keep the storage key in
+         step with DISMISSED_KEY in src/utils/languagePreference.ts. -->
+    <script>
+      (function () {
+        try {
+          var nav = window.navigator;
+          if (nav.webdriver || /bot|crawl|spider|slurp|preview|lighthouse|headless|inspect|validator|facebookexternalhit|embedly|whatsapp|telegram|discord|linkedin|twitter|pinterest|skype|slack|yandex|baidu|petal|semrush|ahrefs|gpt|claude|anthropic|perplexity/i.test(nav.userAgent)) return;
+          if (document.referrer && new URL(document.referrer).origin === location.origin) return;
+          var supported = ['da', 'en', 'es', 'de', 'fr'];
+          var list = nav.languages && nav.languages.length ? nav.languages : [nav.language];
+          var preferred = null;
+          for (var i = 0; i < list.length && !preferred; i++) {
+            var base = String(list[i] || '').toLowerCase().split('-')[0];
+            if (supported.indexOf(base) !== -1) preferred = base;
+          }
+          if (!preferred || localStorage.getItem('languageSuggestionDismissed') === preferred) return;
+          var m = location.pathname.match(/^\/(en|es|de|fr)(\/.*)?$/);
+          var current = m ? m[1] : 'da';
+          if (preferred === current) return;
+          var path = m ? (m[2] || '/') : location.pathname;
+          var target = preferred === 'da' ? path : '/' + preferred + (path === '/' ? '' : path);
+          location.replace(target + location.search + location.hash);
+        } catch (e) {
+          // Storage or URL blocked: stay on the page the URL names.
+        }
+      })();
+    </script>
+
     <!-- AI widget: open the connection to the widget backend right away and
          start fetching its config in parallel with widget.js, instead of the
          script -> config waterfall. The preload URL must match the fetch in

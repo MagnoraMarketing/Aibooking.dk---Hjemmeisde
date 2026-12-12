@@ -59,8 +59,9 @@ const languageBackend: BackendModule = {
 
 // The URL decides the language (/en/... is English, unprefixed is Danish):
 // src/main.tsx and src/entry-server.tsx switch to it and wait for its texts
-// before the first render. A visitor whose browser prefers another language
-// is offered that version by <LanguageSuggestion>, never redirected.
+// before the first render. A visitor arriving from outside the site is sent
+// to their browser's language by the script in index.html (not crawlers);
+// otherwise <LanguageSuggestion> offers it.
 function languageInUrl(): SupportedLanguage {
   if (typeof window === 'undefined') return 'da';
   const { pathname } = window.location;
